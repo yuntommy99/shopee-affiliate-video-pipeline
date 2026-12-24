@@ -173,9 +173,43 @@ export async function generateVoiceoverAndSubtitles(
     return { subtitlesSrt, subtitlesAss };
   } catch (error) {
     const msg = error instanceof Error ? error.message : String(error);
-    logs.push(
-      `Voiceover TTS skipped (${msg}). On GitHub Actions or any internet-connected machine, msedge-tts will generate voiceover.mp3 automatically.`
-    );
-    return { subtitlesSrt, subtitlesAss };
+    logs.push(`Node msedge-tts failed (${msg}) — trying Python edge-tts / gTTS fallback...`);
+    try {
+      const { execFile } = await import('node:child_process');
+      const { promisify } = await import('node:util');
+      const execFileAsync = promisify(execFile);
+
+      // Fallback 1: Python edge-tts CLI
+      try {
+        await execFileAsync('edge-tts', [
+          '--voice',
+          voice,
+          '--text',
+          fullScript,
+          '--write-media',
+          mp3Path,
+        ], { timeout: 30_000 });
+        logs.push(`Generated neural voiceover via Python edge-tts (${voice}): ${path.basename(mp3Path)}`);
+        return { subtitlesSrt, subtitlesAss, voiceoverMp3: mp3Path };
+      } catch {
+        // Continue to Fallback 2: gTTS
+      }
+
+      // Fallback 2: Python gTTS (Malay / English)
+      const lang = storyboard.effectiveConfig.language === 'english_global' ? 'en' : 'ms';
+      await execFileAsync('python3', [
+        '-c',
+        'import sys; from gtts import gTTS; gTTS(text=sys.argv[1], lang=sys.argv[2]).save(sys.argv[3])',
+        fullScript,
+        lang,
+        mp3Path,
+      ], { timeout: 30_000 });
+      logs.push(`Generated voiceover via gTTS (${lang}): ${path.basename(mp3Path)}`);
+      return { subtitlesSrt, subtitlesAss, voiceoverMp3: mp3Path };
+    } catch (fallbackErr) {
+      const fbMsg = fallbackErr instanceof Error ? fallbackErr.message : String(fallbackErr);
+      logs.push(`Voiceover TTS fallback also skipped (${fbMsg}). Continuing with SRT + ASS subtitles.`);
+      return { subtitlesSrt, subtitlesAss };
+    }
   }
 }

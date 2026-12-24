@@ -80,7 +80,7 @@ export async function generateProductionPack(
     return generateOfflineProductionPack(product, effectiveConfig, compliance, slug);
   }
 
-  const modelName = process.env.GEMINI_MODEL?.trim() || 'gemini-2.5-flash';
+  const modelName = process.env.GEMINI_MODEL?.trim() || 'gemini-3.5-flash-lite';
   const totalDurationSec = getTargetDurationSeconds(effectiveConfig.pacing);
   const needs3D =
     effectiveConfig.nicheFormat === 'everyday_hybrid_3d_ugc' ||

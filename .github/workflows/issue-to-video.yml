@@ -21,8 +21,10 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Install FFmpeg
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Install FFmpeg & TTS fallback
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install --quiet edge-tts gTTS || true
 
       - name: Install dependencies
         run: npm install
@@ -42,7 +44,7 @@ jobs:
       - name: Generate Video Production Pack & Render 3D / Voiceover
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
           VEO_MODEL: ${{ vars.VEO_MODEL || 'veo-2.0-generate-001' }}
         run: npm run cli -- batch --id "${{ steps.parse.outputs.item_id }}"
 

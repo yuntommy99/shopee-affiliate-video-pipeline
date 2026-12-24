@@ -252,7 +252,10 @@ export function buildOfflineSceneConfig(
     },
     customGlbPath: config.threeD.customGlbPath,
     layers,
-    calloutBadge: `${product.price} • ${layers.length}-Layer Breakdown`,
+    calloutBadge:
+      product.price && !/lihat beg oren/i.test(product.price)
+        ? `${product.price} • ${layers.length} Key Features`
+        : `${layers.length} Key Highlights`,
   };
 }
 

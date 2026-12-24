@@ -28,8 +28,10 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Install FFmpeg
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Install FFmpeg & TTS fallback
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install --quiet edge-tts gTTS || true
 
       - name: Install dependencies
         run: npm install
@@ -40,7 +42,7 @@ jobs:
       - name: Run batch pipeline on pending products
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
           VEO_MODEL: ${{ vars.VEO_MODEL || 'veo-2.0-generate-001' }}
           SHOPEE_API_ENABLED: ${{ vars.SHOPEE_API_ENABLED || 'false' }}
           SHOPEE_PARTNER_ID: ${{ secrets.SHOPEE_PARTNER_ID }}

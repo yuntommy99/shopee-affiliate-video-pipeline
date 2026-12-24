@@ -1,197 +1,65 @@
-import * as THREE from 'three';
-
 const DEFAULT_CONFIG = {
-  productTitle: '3-Layer Product Cutaway',
-  preset: 'layered_stack',
+  productTitle: 'Featured Product',
   aspectRatio: '9:16',
   width: 1080,
   height: 1920,
   fps: 30,
   durationSeconds: 5,
-  explodeDistance: 1.35,
-  backgroundColor: '#14171f',
+  backgroundColor: '#0f1117',
   accentColor: '#ee4d2d',
-  shaderStyle: 'xray_cutaway',
-  cameraPath: {
-    startAngleDeg: -32,
-    endAngleDeg: 42,
-    elevationDeg: 22,
-    zoomStart: 5.4,
-    zoomEnd: 4.3,
-  },
-  calloutBadge: '3D Layer Breakdown',
+  calloutBadge: 'Quick Breakdown',
   layers: [
-    {
-      id: 'layer_1',
-      name: 'Outer Protective Shell',
-      subtitle: 'Durable finish & precision nozzle',
-      color: '#ee4d2d',
-      material: 'translucent_xray',
-      thickness: 0.36,
-    },
-    {
-      id: 'layer_2',
-      name: 'Core Active Filter',
-      subtitle: 'High-density micro-filtration core',
-      color: '#f4a261',
-      material: 'matte_clay',
-      thickness: 0.3,
-    },
-    {
-      id: 'layer_3',
-      name: 'Precision Base Connector',
-      subtitle: 'Universal leak-proof seal',
-      color: '#2a9d8f',
-      material: 'brushed_metal',
-      thickness: 0.28,
-    },
+    { name: 'Key Feature 1', subtitle: 'Built for everyday convenience', color: '#ee4d2d' },
+    { name: 'Key Feature 2', subtitle: 'Durable finish & easy setup', color: '#f59e0b' },
   ],
 };
 
+function cleanDisplayTitle(raw) {
+  if (!raw) return 'Featured Product';
+  // Trim repetitive Shopee SEO spam titles down to a punchy short headline (max ~6 words / 44 chars)
+  const stripped = String(raw)
+    .replace(/\[[^\]]*\]|\([^)]*\)/g, ' ')
+    .replace(/\bWAutomatic\b/gi, 'Automatic')
+    .replace(/\s+/g, ' ')
+    .trim();
+  const words = stripped.split(' ');
+  let out = '';
+  for (const w of words) {
+    if ((out + ' ' + w).trim().length > 44) break;
+    out = (out + ' ' + w).trim();
+  }
+  return out || stripped.slice(0, 44);
+}
+
 function isLightColor(hex) {
-  const clean = (hex || '#14171f').replace('#', '');
+  const clean = (hex || '#0f1117').replace('#', '');
   if (clean.length !== 6) return false;
   const r = parseInt(clean.slice(0, 2), 16);
   const g = parseInt(clean.slice(2, 4), 16);
   const b = parseInt(clean.slice(4, 6), 16);
-  return (r * 299 + g * 587 + b * 114) / 1000 > 155;
+  return (r * 299 + g * 587 + b * 114) / 1000 > 165;
 }
 
-function easeInOutCubic(t) {
-  return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+function easeOutCubic(t) {
+  return 1 - Math.pow(1 - Math.max(0, Math.min(1, t)), 3);
 }
 
-function createMaterial(layer, shaderStyle, texture) {
-  const baseColor = new THREE.Color(layer.color || '#ee4d2d');
-  const isXray = shaderStyle === 'xray_cutaway' && layer.material === 'translucent_xray';
-
-  if (texture) {
-    return new THREE.MeshStandardMaterial({
-      map: texture,
-      roughness: layer.material === 'gloss_acrylic' ? 0.18 : 0.55,
-      metalness: layer.material === 'brushed_metal' ? 0.55 : 0.08,
-    });
-  }
-
-  if (isXray) {
-    return new THREE.MeshPhysicalMaterial({
-      color: baseColor,
-      transparent: true,
-      opacity: 0.62,
-      roughness: 0.15,
-      metalness: 0.1,
-      transmission: 0.35,
-      clearcoat: 0.8,
-    });
-  }
-
-  if (layer.material === 'brushed_metal') {
-    return new THREE.MeshStandardMaterial({
-      color: baseColor,
-      roughness: 0.32,
-      metalness: 0.78,
-    });
-  }
-
-  if (layer.material === 'gloss_acrylic') {
-    return new THREE.MeshPhysicalMaterial({
-      color: baseColor,
-      roughness: 0.14,
-      metalness: 0.05,
-      clearcoat: 1.0,
-    });
-  }
-
-  return new THREE.MeshStandardMaterial({
-    color: baseColor,
-    roughness: layer.material === 'fabric_weave' ? 0.88 : 0.72,
-    metalness: 0.06,
-  });
+function easeInOutSine(t) {
+  return -(Math.cos(Math.PI * Math.max(0, Math.min(1, t))) - 1) / 2;
 }
 
-function buildLayerMesh(preset, index, total, layer, shaderStyle, texture) {
-  const mat = createMaterial(layer, shaderStyle, texture);
-  const group = new THREE.Group();
-  const thickness = layer.thickness || 0.3;
-
-  if (preset === 'bottle_dispenser') {
-    if (index === 0) {
-      // Cap / pump nozzle
-      const cap = new THREE.Mesh(new THREE.CylinderGeometry(0.32, 0.38, 0.42, 48), mat);
-      const spout = new THREE.Mesh(new THREE.BoxGeometry(0.55, 0.14, 0.16), mat);
-      spout.position.set(0.28, 0.14, 0);
-      group.add(cap, spout);
-    } else if (index === total - 1) {
-      // Base reservoir
-      const base = new THREE.Mesh(new THREE.CylinderGeometry(0.82, 0.76, 0.85, 48), mat);
-      group.add(base);
-    } else {
-      // Inner core bottle / cartridge
-      const body = new THREE.Mesh(new THREE.CylinderGeometry(0.68, 0.68, 0.62, 48), mat);
-      group.add(body);
-    }
-  } else if (preset === 'box_gadget') {
-    const scale = index === 0 ? 1.02 : index === total - 1 ? 0.98 : 0.86;
-    const box = new THREE.Mesh(
-      new THREE.BoxGeometry(1.75 * scale, thickness * 1.15, 1.15 * scale),
-      mat
-    );
-    group.add(box);
-    if (shaderStyle === 'xray_cutaway') {
-      const edges = new THREE.LineSegments(
-        new THREE.EdgesGeometry(box.geometry),
-        new THREE.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.25 })
-      );
-      group.add(edges);
-    }
-  } else if (preset === 'apparel_showcase') {
-    // 3D floating textured swatch / flat-lay card stack (Kids & Raya friendly)
-    const card = new THREE.Mesh(new THREE.BoxGeometry(1.65, 2.05, 0.08), mat);
-    group.add(card);
-    const frame = new THREE.LineSegments(
-      new THREE.EdgesGeometry(card.geometry),
-      new THREE.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.4 })
-    );
-    group.add(frame);
-  } else {
-    // layered_stack (default: filters, pads, cookware, mattresses)
-    const radius = 1.08 - index * 0.06;
-    const disc = new THREE.Mesh(
-      new THREE.CylinderGeometry(radius, radius * 0.98, thickness, 64),
-      mat
-    );
-    group.add(disc);
-    const ring = new THREE.Mesh(
-      new THREE.TorusGeometry(radius * 1.01, 0.025, 16, 64),
-      new THREE.MeshStandardMaterial({
-        color: '#ffffff',
-        roughness: 0.3,
-        metalness: 0.6,
-        transparent: true,
-        opacity: 0.45,
-      })
-    );
-    ring.rotation.x = Math.PI / 2;
-    group.add(ring);
+async function preloadImages(urls) {
+  const loaded = [];
+  for (const url of urls) {
+    const ok = await new Promise((resolve) => {
+      const img = new Image();
+      img.onload = () => resolve(true);
+      img.onerror = () => resolve(false);
+      img.src = url;
+    });
+    if (ok) loaded.push(url);
   }
-
-  return group;
-}
-
-async function loadOptionalTexture(imageName) {
-  if (!imageName) return null;
-  const loader = new THREE.TextureLoader();
-  return new Promise((resolve) => {
-    loader.load(
-      `/textures/${encodeURIComponent(imageName)}`,
-      (tex) => {
-        tex.colorSpace = THREE.SRGBColorSpace;
-        resolve(tex);
-      },
-      undefined,
-      () => resolve(null)
-    );
-  });
+  return loaded;
 }
 
 async function init() {
@@ -201,229 +69,121 @@ async function init() {
       const res = await fetch('/scene_config.json');
       if (res.ok) config = await res.json();
     } catch {
-      // ignore and fall back to default config
+      // use defaults
     }
   }
   config = { ...DEFAULT_CONFIG, ...(config || {}) };
 
-  const lightBg = isLightColor(config.backgroundColor);
-  document.body.style.background = config.backgroundColor;
-
+  const stage = document.getElementById('stage');
+  const bgBlur = document.getElementById('bg-blur');
   const badgeEl = document.getElementById('callout-badge');
   const titleEl = document.getElementById('product-title');
-  const footerEl = document.getElementById('footer-hint');
-  const presetTag = document.getElementById('preset-tag');
-  const progressTag = document.getElementById('progress-tag');
-  const calloutLayer = document.getElementById('callout-layer');
-  const leaderSvg = document.getElementById('leader-lines');
+  const heroCard = document.getElementById('hero-card');
+  const heroImg = document.getElementById('hero-img');
+  const featureStrip = document.getElementById('feature-strip');
+  const progressFill = document.getElementById('progress-fill');
 
-  badgeEl.textContent = config.calloutBadge || '3D Layer Cutaway';
-  badgeEl.style.background = config.accentColor || '#ee4d2d';
-  titleEl.textContent = config.productTitle || 'Product Deconstruction';
-  presetTag.textContent = `${config.preset.replace(/_/g, ' ').toUpperCase()} • ${config.aspectRatio}`;
-
+  const lightBg = isLightColor(config.backgroundColor);
   if (lightBg) {
+    stage.classList.add('light-bg');
     titleEl.classList.add('light-bg');
-    footerEl.classList.add('light-bg');
   }
 
-  const canvas = document.getElementById('canvas');
-  const width = window.innerWidth || config.width || 1080;
-  const height = window.innerHeight || config.height || 1920;
+  // Clean up ugly generic badges like "Lihat Beg Oren • 3-Layer Breakdown"
+  const rawBadge = String(config.calloutBadge || '').trim();
+  badgeEl.textContent =
+    /lihat beg oren/i.test(rawBadge) || !rawBadge ? 'Product Spotlight' : rawBadge;
+  badgeEl.style.background = config.accentColor || '#ee4d2d';
+  progressFill.style.background = config.accentColor || '#ee4d2d';
+  titleEl.textContent = cleanDisplayTitle(config.productTitle);
 
-  const renderer = new THREE.WebGLRenderer({
-    canvas,
-    antialias: true,
-    preserveDrawingBuffer: true,
-    alpha: false,
-  });
-  renderer.setSize(width, height, false);
-  renderer.setPixelRatio(1);
-  renderer.setClearColor(new THREE.Color(config.backgroundColor), 1);
-  renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 1.15;
-
-  const scene = new THREE.Scene();
-
-  const camera = new THREE.PerspectiveCamera(42, width / height, 0.1, 100);
-
-  // Studio 3-point lighting
-  const hemi = new THREE.HemisphereLight(0xffffff, lightBg ? 0xd6cfc7 : 0x22293a, 1.1);
-  scene.add(hemi);
-
-  const keyLight = new THREE.DirectionalLight(0xfff5ea, 1.65);
-  keyLight.position.set(4, 6, 5);
-  scene.add(keyLight);
-
-  const rimLight = new THREE.DirectionalLight(new THREE.Color(config.accentColor || '#ee4d2d'), 0.9);
-  rimLight.position.set(-5, 2, -4);
-  scene.add(rimLight);
-
-  // Subtle floor shadow disc
-  const floorDisc = new THREE.Mesh(
-    new THREE.CircleGeometry(2.6, 64),
-    new THREE.MeshBasicMaterial({
-      color: lightBg ? 0xe5dfd7 : 0x1e2433,
-      transparent: true,
-      opacity: 0.65,
-    })
+  // Collect unique real product photos (zero warped cylinders!)
+  const candidates = Array.from(
+    new Set(
+      (config.layers || [])
+        .map((l) => l.textureImage)
+        .filter(Boolean)
+        .map((name) => `/textures/${encodeURIComponent(name)}`)
+    )
   );
-  floorDisc.rotation.x = -Math.PI / 2;
-  floorDisc.position.y = -2.1;
-  scene.add(floorDisc);
+  const images = await preloadImages(candidates);
 
-  const rootGroup = new THREE.Group();
-  scene.add(rootGroup);
-
-  const layerObjects = [];
-  const layers = Array.isArray(config.layers) && config.layers.length > 0
-    ? config.layers
-    : DEFAULT_CONFIG.layers;
-
-  const centerOffset = (layers.length - 1) / 2;
-
-  for (let i = 0; i < layers.length; i++) {
-    const layer = layers[i];
-    const tex = await loadOptionalTexture(layer.textureImage);
-    const meshGroup = buildLayerMesh(
-      config.preset,
-      i,
-      layers.length,
-      layer,
-      config.shaderStyle,
-      tex
-    );
-
-    const basePos =
-      config.preset === 'apparel_showcase'
-        ? new THREE.Vector3((i - centerOffset) * 0.15, 0, -i * 0.12)
-        : new THREE.Vector3(0, (centerOffset - i) * 0.36, 0);
-
-    const explodedPos =
-      config.preset === 'apparel_showcase'
-        ? new THREE.Vector3(
-            (i - centerOffset) * (0.72 * config.explodeDistance),
-            (centerOffset - i) * 0.25,
-            (centerOffset - Math.abs(i - centerOffset)) * 0.35
-          )
-        : new THREE.Vector3(0, (centerOffset - i) * (0.95 * config.explodeDistance), 0);
-
-    meshGroup.position.copy(basePos);
-    rootGroup.add(meshGroup);
-
-    // Create HTML callout card
-    const callout = document.createElement('div');
-    callout.className = `callout${lightBg ? ' light-bg' : ''}`;
-    callout.innerHTML = `
-      <div class="callout-name">
-        <span class="callout-dot" style="background:${layer.color || '#ee4d2d'}"></span>
-        <span>${layer.name}</span>
-      </div>
-      ${layer.subtitle ? `<div class="callout-sub">${layer.subtitle}</div>` : ''}
-    `;
-    calloutLayer.appendChild(callout);
-
-    // SVG leader line
-    const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
-    line.setAttribute('stroke', lightBg ? 'rgba(28,25,23,0.42)' : 'rgba(255,255,255,0.52)');
-    line.setAttribute('stroke-width', '2');
-    line.setAttribute('stroke-dasharray', '5 4');
-    leaderSvg.appendChild(line);
-
-    layerObjects.push({
-      layer,
-      meshGroup,
-      basePos,
-      explodedPos,
-      callout,
-      line,
-      side: i % 2 === 0 ? -1 : 1,
-    });
+  if (images.length > 0) {
+    heroImg.src = images[0];
+    bgBlur.style.backgroundImage = `url("${images[0]}")`;
+  } else {
+    heroCard.style.background = 'linear-gradient(135deg, #272c3a, #171a24)';
+    heroImg.style.display = 'none';
   }
+
+  // Show up to 2 crisp animated feature pills (no clutter)
+  const layers = (config.layers || DEFAULT_CONFIG.layers).slice(0, 2);
+  const pillEls = layers.map((layer) => {
+    const el = document.createElement('div');
+    el.className = `feature-pill${lightBg ? ' light-bg' : ''}`;
+    const dotColor = layer.color || config.accentColor || '#ee4d2d';
+    el.innerHTML = `
+      <span class="pill-accent" style="background:${dotColor};color:${dotColor}"></span>
+      <div>
+        <div class="pill-title">${layer.name || ''}</div>
+        ${
+          layer.subtitle && layer.subtitle !== layer.name
+            ? `<div class="pill-sub">${layer.subtitle}</div>`
+            : ''
+        }
+      </div>
+    `;
+    featureStrip.appendChild(el);
+    return el;
+  });
+
+  let currentImgIdx = 0;
 
   function renderAtProgress(progress) {
     const p = Math.max(0, Math.min(1, progress));
-    // Explode from 0.12 -> 0.55, hold exploded until 0.85, gently settle slightly
-    let explodeT = 0;
-    if (p < 0.12) {
-      explodeT = 0;
-    } else if (p < 0.55) {
-      explodeT = easeInOutCubic((p - 0.12) / 0.43);
-    } else if (p < 0.86) {
-      explodeT = 1;
-    } else {
-      explodeT = 1 - 0.18 * easeInOutCubic((p - 0.86) / 0.14);
+
+    // Smoothly cycle through uploaded product photos with zero distortion
+    if (images.length > 1) {
+      const idx = Math.min(images.length - 1, Math.floor(p * images.length));
+      if (idx !== currentImgIdx) {
+        currentImgIdx = idx;
+        heroImg.src = images[idx];
+        bgBlur.style.backgroundImage = `url("${images[idx]}")`;
+      }
     }
 
-    const camPath = config.cameraPath || DEFAULT_CONFIG.cameraPath;
-    const angleRad = THREE.MathUtils.degToRad(
-      THREE.MathUtils.lerp(camPath.startAngleDeg, camPath.endAngleDeg, easeInOutCubic(p))
-    );
-    const elevRad = THREE.MathUtils.degToRad(camPath.elevationDeg);
-    const dist = THREE.MathUtils.lerp(camPath.zoomStart, camPath.zoomEnd, explodeT);
+    // Subtle 3D card float & Ken Burns zoom inside the rounded frame
+    const segCount = Math.max(1, images.length);
+    const localP = (p * segCount) % 1;
+    const zoom = 1.0 + 0.08 * easeInOutSine(localP);
+    heroImg.style.transform = `scale(${zoom.toFixed(4)})`;
 
-    camera.position.set(
-      Math.sin(angleRad) * Math.cos(elevRad) * dist,
-      Math.sin(elevRad) * dist + 0.1,
-      Math.cos(angleRad) * Math.cos(elevRad) * dist
-    );
-    camera.lookAt(0, -0.08, 0);
+    const rotY = Math.sin(p * Math.PI * 2) * 3.8;
+    const rotX = Math.cos(p * Math.PI * 2) * 2.2;
+    const floatY = Math.sin(p * Math.PI * 2) * -8;
+    heroCard.style.transform = `translateY(${floatY.toFixed(2)}px) rotateY(${rotY.toFixed(2)}deg) rotateX(${rotX.toFixed(2)}deg)`;
 
-    rootGroup.rotation.y = p * Math.PI * 0.42;
-
-    const currentSec = (p * (config.durationSeconds || 5)).toFixed(1);
-    progressTag.textContent = `${currentSec}s / ${(config.durationSeconds || 5).toFixed(1)}s`;
-
-    const viewW = canvas.clientWidth || width;
-    const viewH = canvas.clientHeight || height;
-
-    layerObjects.forEach((item, idx) => {
-      item.meshGroup.position.lerpVectors(item.basePos, item.explodedPos, explodeT);
-      if (config.preset === 'apparel_showcase') {
-        item.meshGroup.rotation.y = (idx - centerOffset) * 0.24 * explodeT;
-      }
-
-      // Project anchor to 2D viewport coordinates
-      const worldPos = new THREE.Vector3();
-      item.meshGroup.getWorldPosition(worldPos);
-      const projected = worldPos.clone().project(camera);
-      const anchorX = (projected.x * 0.5 + 0.5) * viewW;
-      const anchorY = (-projected.y * 0.5 + 0.5) * viewH;
-
-      const labelX = item.side < 0 ? viewW * 0.27 : viewW * 0.73;
-      const labelY = Math.max(
-        viewH * 0.24,
-        Math.min(viewH * 0.84, anchorY + (idx - centerOffset) * 18)
-      );
-
-      const labelAlpha = Math.max(0, Math.min(1, (explodeT - 0.15) * 1.6));
-      item.callout.style.left = `${labelX}px`;
-      item.callout.style.top = `${labelY}px`;
-      item.callout.style.opacity = String(labelAlpha);
-
-      item.line.setAttribute('x1', String(anchorX));
-      item.line.setAttribute('y1', String(anchorY));
-      item.line.setAttribute('x2', String(labelX));
-      item.line.setAttribute('y2', String(labelY));
-      item.line.setAttribute('opacity', String(labelAlpha));
+    // Staggered entrance for the feature pills
+    pillEls.forEach((el, idx) => {
+      const start = 0.08 + idx * 0.18;
+      const t = easeOutCubic((p - start) / 0.22);
+      const slideX = (1 - t) * -28;
+      el.style.opacity = t.toFixed(3);
+      el.style.transform = `translateX(${slideX.toFixed(1)}px)`;
     });
 
-    renderer.render(scene, camera);
+    progressFill.style.width = `${(p * 100).toFixed(2)}%`;
   }
 
   window.__RENDER_FRAME__ = renderAtProgress;
   window.__SCENE_READY__ = true;
+  renderAtProgress(0.35);
 
-  // Render initial hero frame
-  renderAtProgress(0.45);
-
-  // If opened interactively in a browser (not driven by headless frame stepper), loop smoothly
   if (!window.__HEADLESS_CAPTURE__) {
     const durationMs = (config.durationSeconds || 5) * 1000;
     const start = performance.now();
     const tick = (now) => {
-      const p = ((now - start) % durationMs) / durationMs;
-      renderAtProgress(p);
+      renderAtProgress(((now - start) % durationMs) / durationMs);
       requestAnimationFrame(tick);
     };
     requestAnimationFrame(tick);
