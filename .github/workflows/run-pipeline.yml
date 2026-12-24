@@ -1,0 +1,82 @@
+name: Run Affiliate Video Batch Pipeline
+
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - "products.json"
+      - "inputs/**"
+  workflow_dispatch:
+    inputs:
+      run_all:
+        description: "Re-run ALL products (even ones marked done)?"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  run-pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Chromium for Three.js 9:16 headless rendering
+        run: npx playwright-core install chromium
+
+      - name: Run batch pipeline on pending products
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          VEO_MODEL: ${{ vars.VEO_MODEL || 'veo-2.0-generate-001' }}
+          SHOPEE_API_ENABLED: ${{ vars.SHOPEE_API_ENABLED || 'false' }}
+          SHOPEE_PARTNER_ID: ${{ secrets.SHOPEE_PARTNER_ID }}
+          SHOPEE_PARTNER_KEY: ${{ secrets.SHOPEE_PARTNER_KEY }}
+          SHOPEE_ACCESS_TOKEN: ${{ secrets.SHOPEE_ACCESS_TOKEN }}
+          SHOPEE_USER_ID: ${{ secrets.SHOPEE_USER_ID }}
+        run: |
+          if [ "${{ inputs.run_all }}" = "true" ]; then
+            npm run cli -- batch --all
+          else
+            npm run batch
+          fi
+
+      - name: Commit generated text & JSON production packs
+        run: |
+          git config user.name "Affiliate Video Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add products.json output/ state/
+          if ! git diff --cached --quiet; then
+            git commit -m "Generate affiliate video production pack [skip ci]"
+            git push
+          else
+            echo "No new text deliverables to commit."
+          fi
+
+      - name: Upload rendered videos & voiceovers as downloadable artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: affiliate-video-media-${{ github.run_number }}
+          path: |
+            output/*/media/*.mp4
+            output/*/media/*.webm
+            output/*/media/*.mp3
+            output/*/media/*.srt
+            output/*/media/*.ass
+            output/*/media/stitch.sh
+          if-no-files-found: ignore
+          retention-days: 30
