@@ -21,31 +21,40 @@
   "layers": [
     {
       "id": "layer_1",
-      "name": "Kualiti kemas & praktikal untuk ke",
-      "subtitle": "Kualiti kemas & praktikal untuk kegunaan harian",
-      "color": "#e85d3f",
-      "material": "translucent_xray",
+      "name": "Top Lid Cover",
+      "subtitle": "Secure seal keeps dry food fresh & crispy",
+      "color": "#222222",
+      "material": "matte_clay",
       "thickness": 0.36,
       "textureImage": "photo_1.jpg"
     },
     {
       "id": "layer_2",
-      "name": "Layer 2",
-      "subtitle": "Layer 2",
-      "color": "#f4a261",
+      "name": "2L Container Body",
+      "subtitle": "Compact capacity ideal for daily cat feeding",
+      "color": "#1A1A1A",
       "material": "matte_clay",
       "thickness": 0.28,
       "textureImage": "photo_2.jpg"
     },
     {
       "id": "layer_3",
-      "name": "Layer 3",
-      "subtitle": "Layer 3",
-      "color": "#2a9d8f",
-      "material": "brushed_metal",
+      "name": "WiFi Control Panel",
+      "subtitle": "Smart scheduling right from your smartphone",
+      "color": "#111111",
+      "material": "gloss_acrylic",
       "thickness": 0.28,
       "textureImage": "photo_3.jpg"
+    },
+    {
+      "id": "layer_4",
+      "name": "304 Stainless Steel Bowl",
+      "subtitle": "Hygenic food grade, prevents black chin",
+      "color": "#E5E5E5",
+      "material": "brushed_metal",
+      "thickness": 0.28,
+      "textureImage": "photo_4.jpg"
     }
   ],
-  "calloutBadge": "Lihat Beg Oren • 3-Layer Breakdown"
+  "calloutBadge": "3 Key Highlights"
 }

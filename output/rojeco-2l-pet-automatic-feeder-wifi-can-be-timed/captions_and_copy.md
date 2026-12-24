@@ -7,85 +7,71 @@
 
 ## Shopee Video (Orange Bag CTA + AI-Label Reminder)
 
-**Hook / Video Title:** ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Qua — Lihat Beg Oren
+**Hook / Video Title:** Wajib Ada Untuk Owner Kucing Sibuk!
 
 **Caption (Ready to Copy & Paste):**
 ```text
-Penat kan tengok masalah sama setiap hari? Cuba tengok ROJECO 2L Pet Automatic Feeder WiFi Can Be Tim ni dulu!
+Pening kepala kalau terpaksa balik lewat dan kucing lapar kat rumah? ROJECO 2L WiFi Automatic Pet Feeder ni memang penyelamat! Boleh set masa guna phone je, makanan keluar ikut sukatan. Bowl pun 304 stainless steel, tak mudah berminyak dan elak dagu hitam kucing. Kualiti kemas & praktikal untuk kegunaan harian! Dapatkan segera di Beg Oren.
 
-ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Quantitative WAutomatic Pet Feeder (Lihat Beg Oren)
-• Kualiti kemas & praktikal untuk kegunaan harian
-
-Nak grab sebelum baucar habis? Tekan Beg Oren kat bawah sekarang! 🧡
-
-#ShopeeVideoMY #ShopeeFindsMY #RacunShopee #BegOren #BarangRumahMY
+#ROJECO #AutoPetFeeder #PeralatanKucing #ShopeeVideoMY #SmartFeeder
 ```
 
 **Pinned Comment:**
 ```text
-Link produk ada di Beg Oren 🧡 Harga semasa sekitar Lihat Beg Oren (jangan lupa claim baucar sebelum checkout!).
+Nak kucing selalu on-time makan walaupun korang sibuk? Klik link kat Beg Oren sekarang! 🐾👇
 ```
 
-**Primary CTA:** Tekan Beg Oren di bawah sekarang sebelum stok/baucar habis! 🧡
+**Primary CTA:** Tekan Beg Oren bawah ni!
 
 **Platform Safety Notes:**
-- Wajib hidupkan label "AI-Generated Content" / "Kandungan Dijana AI" semasa upload di Shopee Video.
+- Reminder: Enable the "AI-Generated Content" toggle when uploading to Shopee Video.
 
 ---
 
 ## TikTok (Clean — Zero Shopee / Beg Oren Mentions)
 
-**Hook / Video Title:** ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Qua
+**Hook / Video Title:** Cara Senang Jaga Makan Kucing Bila Korang Sibuk Bekerja!
 
 **Caption (Ready to Copy & Paste):**
 ```text
-Penat kan tengok masalah sama setiap hari? Cuba tengok ROJECO 2L Pet Automatic Feeder WiFi Can Be Tim ni dulu!
+Tak sempat nak isi makanan kucing on-time? Korang wajib cuba ROJECO 2L WiFi Automatic Pet Feeder ni. Kawal ikut apps kat phone, sangat mudah dan praktikal untuk harian. Paling penting bowl 304 stainless steel, selamat dari masalah dagu hitam kucing! Kualiti kemas & praktikal untuk kegunaan harian. Cepat tengok beg kuning sekarang!
 
-ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Quantitative WAutomatic Pet Feeder (Lihat beg kuning)
-• Kualiti kemas & praktikal untuk kegunaan harian
-
-Memang berbaloi untuk kegunaan harian. Korang pernah cuba benda macam ni? Komen kat bawah!
-
-#TikTokMalaysia #RacunTikTok #BarangBestMY #ReviewJujur #TipsRumahMY
+#ROJECO #AutoPetFeeder #CatFeeder #TikTokShopMY #KucingMalaysia
 ```
 
 **Pinned Comment:**
 ```text
-Siapa nak detail produk ni, boleh tengok pautan di profil / beg kuning ya! ✨
+Best sangat feeder ni, tak risau dah tinggalkan kucing kat rumah. Jom tengok beg kuning! 🐱✨
 ```
 
-**Primary CTA:** Simpan video ni & cek pautan di profil sebelum stok habis!
+**Primary CTA:** Klik beg kuning di bawah!
 
 **Platform Safety Notes:**
-- Cross-platform check passed: all "Shopee" / "Beg Oren" mentions automatically removed for TikTok safety.
+- Cross-platform check passed: Shopee/Beg Oren mentions stripped.
 
 ---
 
 ## Threads / IG Reels (Link-in-Caption Copy)
 
-**Hook / Video Title:** Review ringkas: ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed
+**Hook / Video Title:** Penyelamat Pet Owner Sibuk! 🐱🤖
 
 **Caption (Ready to Copy & Paste):**
 ```text
-Penat kan tengok masalah sama setiap hari? Cuba tengok ROJECO 2L Pet Automatic Feeder WiFi Can Be Tim ni dulu!
+Siapa kat sini selalu balik lewat kerja sampai risaukan schedule makan anak bulus? ROJECO 2L WiFi Pet Feeder ni ada app control, boleh set timing quantitative feeding dengan senang.
 
-Baru jumpa ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Quantitative WAutomatic Pet Feeder (Lihat Beg Oren) yang betul-betul kemas:
-• Kualiti kemas & praktikal untuk kegunaan harian
+Plus point: 304 stainless steel bowl dia memang best, tak mudah simpan minyak dan elak black chin kat kucing.
 
-Link pembelian: https://s.shopee.com.my/gSfqR0ux1
+Kualiti kemas & praktikal untuk kegunaan harian. Check link in bio / DM untuk detail!
 
-#MalaysiaFinds #ReelsMalaysia #ThreadsMY #HomeFindsMY #AffiliateMY
+#ROJECO #SmartPetFeeder #CatLoversMalaysia #IGReelsMY #PetEssentials
 ```
 
 **Pinned Comment:**
 ```text
-Link terus ke produk: https://s.shopee.com.my/gSfqR0ux1 — save post ni supaya senang cari nanti!
+Komen 'NAK' kalau korang nak mimin share link discount hari ni! 👇
 ```
 
-**Primary CTA:** Save post ini & klik link di caption / komen pertama.
-
-**Platform Safety Notes:**
-- Include clear affiliate disclosure (e.g., #ad / #affiliate) if required by your account settings.
+**Primary CTA:** Klik link di bio untuk beli!
 
 ---
 

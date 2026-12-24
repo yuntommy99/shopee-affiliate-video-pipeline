@@ -1,6 +1,6 @@
 # Image-to-Video Prompt Pack: ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Quantitative WAutomatic Pet Feeder
 
-- **Generated:** 2026-12-24T18:01:23.434Z (`offline_template`)
+- **Generated:** 2026-12-24T18:08:40.771Z (`gemini`)
 - **Format:** `everyday_hybrid_3d_ugc` | **Visual Style:** `raw_iphone_ugc`
 - **Aspect Ratio:** `9:16` | **Total Length:** ~28s
 - **Price:** Lihat Beg Oren
@@ -20,68 +20,68 @@
 
 ## Scene 1 (0s–5s) — `3d_cutaway`
 
-- **Camera Move:** Smooth 3D orbital arc (-32° to +42°) with subtle push-in as layers separate.
-- **On-Screen Text:** MACAM MANA IA BERFUNGSI? (Lihat Beg Oren)
+- **Camera Move:** Smooth cinematic push-in rotation showcasing internal parts separating cleanly
+- **On-Screen Text:** Susah nak bagi makan on time?
 - **Voiceover (bm_santai):** "Eh, tunggu dulu! Sebelum checkout, tengok detail ROJECO 2L Pet Automatic Feeder WiFi Can Be T ni dulu."
-- **Reference Image Anchor:** photo_1.jpg (front), photo_2.jpg (closeup_material), photo_3.jpg (other), photo_4.jpg (other), photo_5.jpg (other), photo_6.jpg (other), photo_7.jpg (other), photo_8.jpg (other)
+- **Reference Image Anchor:** photo_1.jpg (front), photo_2.jpg (closeup_material), photo_3.jpg (other), photo_4.jpg (other)
 
 **Copy-Paste Prompt (Google Flow / Veo / Kling):**
 ```text
-[3D CUTAWAY - RENDERED VIA THREE.JS] Vertical 9:16 3D exploded-view animation of ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Quantitative WAutomatic Pet Feeder. Matte clay and translucent X-ray cutaway showing internal layers: Kualiti kemas & praktikal untuk kegunaan harian. Smooth orbital camera, crisp floating specification lines. Strictly anchored to uploaded reference images [photo_1.jpg (front), photo_2.jpg (closeup_material), photo_3.jpg (other), photo_4.jpg (other), photo_5.jpg (other), photo_6.jpg (other), photo_7.jpg (other), photo_8.jpg (other)] — preserve exact fabric weave, lace/stitching, geometry, colors, and proportions with zero morphing or hallucinated features.
+3D exploded view cutaway of ROJECO 2L black automatic pet feeder showing detachable lid, main container, 304 stainless steel bowl, and inner paddle mechanism floating apart, studio lighting, clean minimal background
 ```
 
 **Negative Prompt (Avoid Morphing / Policy Violations):**
 ```text
-distorted logo, morphed fabric pattern, extra fingers, hallucinated buttons or accessories, blurry product details, watermark
+blurry, low quality, distorted parts, extra buttons, non-black housing, distorted logo, morphed fabric pattern, extra fingers, hallucinated buttons or accessories, blurry product details, watermark
 ```
 
-## Scene 2 (5s–13s) — `ugc_demo`
+## Scene 2 (5s–12s) — `ugc_demo`
 
-- **Camera Move:** Close-up handheld demonstration angle.
-- **On-Screen Text:** Kualiti kemas & praktikal untuk kegunaan har
-- **Voiceover (bm_santai):** "Ini bahagian paling penting: Kualiti kemas & praktikal untuk kegunaan harian. Nampak terus beza fungsi dia dari dalam."
-- **Reference Image Anchor:** photo_1.jpg (front), photo_2.jpg (closeup_material), photo_3.jpg (other), photo_4.jpg (other), photo_5.jpg (other), photo_6.jpg (other), photo_7.jpg (other), photo_8.jpg (other)
+- **Camera Move:** Handheld iPhone style, steady close-up tracking the app screen to the feeding bowl
+- **On-Screen Text:** Control Guna Phone Saja! 📱
+- **Voiceover (bm_santai):** "Guna app je kat phone! Walaupun korang kat luar, boleh set masa atau tekan je nak kibble keluar ikut sukatan."
+- **Reference Image Anchor:** photo_1.jpg (front), photo_2.jpg (closeup_material), photo_3.jpg (other), photo_4.jpg (other)
 
 **Copy-Paste Prompt (Google Flow / Veo / Kling):**
 ```text
-Vertical 9:16. Shot on iPhone 15 Pro handheld, subtle natural micro-shake, authentic Malaysian terrace house daylight streaming through window, candid everyday UGC aesthetic, zero studio gloss. Authentic real-world demonstration of ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Quantitative WAutomatic Pet Feeder in use (Kualiti kemas & praktikal untuk kegunaan harian), natural Malaysian household background, realistic physics and lighting. Strictly anchored to uploaded reference images [photo_1.jpg (front), photo_2.jpg (closeup_material), photo_3.jpg (other), photo_4.jpg (other), photo_5.jpg (other), photo_6.jpg (other), photo_7.jpg (other), photo_8.jpg (other)] — preserve exact fabric weave, lace/stitching, geometry, colors, and proportions with zero morphing or hallucinated features.
+Close-up of a Malaysian person holding a smartphone displaying an orange pet feeding app, next to a black ROJECO 2L automatic pet feeder dispensing kibble into its 304 stainless steel bowl, natural indoor lighting
 ```
 
 **Negative Prompt (Avoid Morphing / Policy Violations):**
 ```text
-distorted logo, morphed fabric pattern, extra fingers, hallucinated buttons or accessories, blurry product details, watermark
+blurry fingers, fake phone screen, different machine brand, distorted logo, morphed fabric pattern, extra fingers, hallucinated buttons or accessories, blurry product details, watermark
 ```
 
-## Scene 3 (13s–21s) — `ugc_demo`
+## Scene 3 (12s–20s) — `ugc_demo`
 
-- **Camera Move:** Over-the-shoulder POV real-use shot.
-- **On-Screen Text:** Kualiti kemas & praktikal untuk kegunaan har
-- **Voiceover (bm_santai):** "Tambahan pula, senang digunakan setiap hari tanpa leceh. berbaloi dengan harga yang ditawarkan — memang praktikal untuk kegunaan harian kat rumah."
-- **Reference Image Anchor:** photo_1.jpg (front), photo_2.jpg (closeup_material), photo_3.jpg (other), photo_4.jpg (other), photo_5.jpg (other), photo_6.jpg (other), photo_7.jpg (other), photo_8.jpg (other)
+- **Camera Move:** Macro pan across the stainless steel bowl surface and water splashing cleanly
+- **On-Screen Text:** Bowl Stainless Steel 304 Anti-Black Chin!
+- **Voiceover (bm_santai):** "Paling best, bowl dia pakai 304 stainless steel. Tak mudah berminyak, elak kucing kena 'black chin' atau dagu hitam!"
+- **Reference Image Anchor:** photo_1.jpg (front), photo_2.jpg (closeup_material), photo_3.jpg (other), photo_4.jpg (other)
 
 **Copy-Paste Prompt (Google Flow / Veo / Kling):**
 ```text
-Vertical 9:16. Shot on iPhone 15 Pro handheld, subtle natural micro-shake, authentic Malaysian terrace house daylight streaming through window, candid everyday UGC aesthetic, zero studio gloss. Authentic real-world demonstration of ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Quantitative WAutomatic Pet Feeder in use (Kualiti kemas & praktikal untuk kegunaan harian), natural Malaysian household background, realistic physics and lighting. Strictly anchored to uploaded reference images [photo_1.jpg (front), photo_2.jpg (closeup_material), photo_3.jpg (other), photo_4.jpg (other), photo_5.jpg (other), photo_6.jpg (other), photo_7.jpg (other), photo_8.jpg (other)] — preserve exact fabric weave, lace/stitching, geometry, colors, and proportions with zero morphing or hallucinated features.
+Macro shot of a 304 stainless steel pet food bowl from the ROJECO feeder being cleaned under running water, gleaming metal reflection, pristine condition
 ```
 
 **Negative Prompt (Avoid Morphing / Policy Violations):**
 ```text
-distorted logo, morphed fabric pattern, extra fingers, hallucinated buttons or accessories, blurry product details, watermark
+scratched bowl, dirty water, rusty metal, distorted logo, morphed fabric pattern, extra fingers, hallucinated buttons or accessories, blurry product details, watermark
 ```
 
-## Scene 4 (21s–28s) — `cta`
+## Scene 4 (20s–28s) — `cta`
 
-- **Camera Move:** Steady handheld hero reveal with slight pull-back.
-- **On-Screen Text:** CEK HARGA PROMO SEKARANG 👇
-- **Voiceover (bm_santai):** "Kalau nak cuba sendiri sebelum harga naik, tekan beg oren kat bawah sekarang ya!"
-- **Reference Image Anchor:** photo_1.jpg (front), photo_2.jpg (closeup_material), photo_3.jpg (other), photo_4.jpg (other), photo_5.jpg (other), photo_6.jpg (other), photo_7.jpg (other), photo_8.jpg (other)
+- **Camera Move:** Low angle slow pan from happy cat eating to the feeder body and control panel
+- **On-Screen Text:** Jom Dapatkan Sekarang!
+- **Voiceover (bm_santai):** "Tak perlu risau lagi kalau sibuk bekerja. Klik beg oren bawah ni sekarang sementara stok promosi masih ada!"
+- **Reference Image Anchor:** photo_1.jpg (front), photo_2.jpg (closeup_material), photo_3.jpg (other), photo_4.jpg (other)
 
 **Copy-Paste Prompt (Google Flow / Veo / Kling):**
 ```text
-Vertical 9:16. Shot on iPhone 15 Pro handheld, subtle natural micro-shake, authentic Malaysian terrace house daylight streaming through window, candid everyday UGC aesthetic, zero studio gloss. Clean real-world after-result tabletop shot of ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Quantitative WAutomatic Pet Feeder in everyday Malaysian home environment, crisp product visibility, warm natural lighting. Strictly anchored to uploaded reference images [photo_1.jpg (front), photo_2.jpg (closeup_material), photo_3.jpg (other), photo_4.jpg (other), photo_5.jpg (other), photo_6.jpg (other), photo_7.jpg (other), photo_8.jpg (other)] — preserve exact fabric weave, lace/stitching, geometry, colors, and proportions with zero morphing or hallucinated features.
+A cute cat eating happily from the 304 stainless steel bowl of a black ROJECO 2L automatic pet feeder, cozy living room background, warm cinematic lighting
 ```
 
 **Negative Prompt (Avoid Morphing / Policy Violations):**
 ```text
-distorted logo, morphed fabric pattern, extra fingers, hallucinated buttons or accessories, blurry product details, watermark
+plastic bowl, dog instead of cat, incorrect feeder design, distorted logo, morphed fabric pattern, extra fingers, hallucinated buttons or accessories, blurry product details, watermark
 ```

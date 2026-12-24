@@ -1,6 +1,6 @@
 # A/B/C Script Variations & Strategy Brief: ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Quantitative WAutomatic Pet Feeder
 
-- **Run ID:** `run-732c7b5e`
+- **Run ID:** `run-8cd6d0bf`
 - **MYR Price Tier:** `mid` (price unset) → Recommended **28s** (4 beats)
 - **Awareness Stage:** `problem_aware` | **Ad Format:** `problem_demo`
 - **Recommended Malaysian Posting Slot:** 8:30 PM – 9:30 PM MYT (High-Intent Evening Review Window)

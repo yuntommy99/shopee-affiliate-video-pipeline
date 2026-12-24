@@ -12,6 +12,6 @@ Style: Default,Arial,58,&H00FFFFFF,&H002D4DEE,&H00121212,&H64000000,-1,0,0,0,100
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.00,0:00:05.00,Default,,0,0,0,,Eh, tunggu dulu! Sebelum checkout, tengok detail ROJECO 2L Pet Automatic Feeder WiFi Can Be T ni dulu.
-Dialogue: 0,0:00:05.00,0:00:13.00,Default,,0,0,0,,Ini bahagian paling penting: Kualiti kemas & praktikal untuk kegunaan harian. Nampak terus beza fungsi dia dari dalam.
-Dialogue: 0,0:00:13.00,0:00:21.00,Default,,0,0,0,,Tambahan pula, senang digunakan setiap hari tanpa leceh. berbaloi dengan harga yang ditawarkan — memang praktikal untuk kegunaan harian kat rumah.
-Dialogue: 0,0:00:21.00,0:00:28.00,Default,,0,0,0,,Kalau nak cuba sendiri sebelum harga naik, tekan beg oren kat bawah sekarang ya!
+Dialogue: 0,0:00:05.00,0:00:12.00,Default,,0,0,0,,Guna app je kat phone! Walaupun korang kat luar, boleh set masa atau tekan je nak kibble keluar ikut sukatan.
+Dialogue: 0,0:00:12.00,0:00:20.00,Default,,0,0,0,,Paling best, bowl dia pakai 304 stainless steel. Tak mudah berminyak, elak kucing kena 'black chin' atau dagu hitam!
+Dialogue: 0,0:00:20.00,0:00:28.00,Default,,0,0,0,,Tak perlu risau lagi kalau sibuk bekerja. Klik beg oren bawah ni sekarang sementara stok promosi masih ada!
