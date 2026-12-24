@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-24T16:05:35.000Z",
+  "generatorMode": "gemini",
+  "productSlug": "sticker-nama-uv-dtf-kalis-air",
+  "product": {
+    "title": "Sticker Nama UV DTF Kalis Air & Waterproof untuk Barang Anak (4cm x 1.5cm)",
+    "price": "Lihat Beg Oren",
+    "shopeeUrl": "https://s.shopee.com.my/5qAlqBVyo2",
+    "specs": [
+      "UV DTF Print with raised embossed texture and glossy protective varnish layer",
+      "Waterproof & mild-scratch proof — tahan basuh & tak mudah tanggal",
+      "Easy 3-step no-heat-press application: Tampal, gosok & cabut filem plastik jernih",
+      "Size 4cm x 1.5cm (1 set = 1 custom name, 1-2 words) in cute cartoon styles & 6 fonts (White/Black)",
+      "Multi-surface stick: black school shoes, water bottles/tumblers, pencil cases, notebooks, stationery, tupperware & laptops"
+    ],
+    "commissionNotes": "Shopee Malaysia — Printz Shop MY (verify Beg Oren commission rate before posting)",
+    "referenceImages": [
+      { "path": "inputs/sticker-nama-uv-dtf-kalis-air/photo-1.jpg", "label": "photo-1.jpg", "role": "front" },
+      { "path": "inputs/sticker-nama-uv-dtf-kalis-air/photo-2.jpg", "label": "photo-2.jpg", "role": "layers" },
+      { "path": "inputs/sticker-nama-uv-dtf-kalis-air/photo-3.jpg", "label": "photo-3.jpg", "role": "other" },
+      { "path": "inputs/sticker-nama-uv-dtf-kalis-air/photo-4.jpg", "label": "photo-4.jpg", "role": "closeup_material" },
+      { "path": "inputs/sticker-nama-uv-dtf-kalis-air/photo-5.jpg", "label": "photo-5.jpg", "role": "closeup_material" },
+      { "path": "inputs/sticker-nama-uv-dtf-kalis-air/photo-6.png", "label": "photo-6.png", "role": "other" }
+    ]
+  },
+  "effectiveConfig": {
+    "nicheFormat": "everyday_hybrid_3d_ugc",
+    "visualStyle": "3d_technical_cutaway",
+    "language": "bm_santai",
+    "hookStyle": "pain_point",
+    "pacing": "standard_25_30s",
+    "generationEngine": "threejs_auto_render",
+    "aspectRatio": "9:16",
+    "platforms": ["shopee_video", "tiktok", "threads_ig"],
+    "postingMode": "local_export",
+    "threeD": {
+      "preset": "layered_stack",
+      "explodeDistance": 1.35,
+      "durationSeconds": 5,
+      "fps": 30
+    },
+    "voiceover": {
+      "enabled": true,
+      "voice": "ms-MY-YasminNeural",
+      "burnSubtitles": true
+    }
+  },
+  "compliance": {
+    "containsMinorsFlag": true,
+    "minorKeywordsDetected": ["anak"],
+    "minorsGuardrailApplied": true,
+    "overridesApplied": [
+      "Locked all demo scenes to product-only tabletop / flat-lay / adult-hand-holding-shoe framing (ZERO realistic AI children or human minors in frame).",
+      "Removed copyrighted character brand names from AI prompts and anchored strictly to uploaded seller reference images."
+    ],
+    "policyWarnings": [
+      "Enable the AI-Generated Content / Kandungan Dijana AI toggle on Shopee Video before posting."
+    ],
+    "shopeeAiDisclosureRequired": true,
+    "tiktokCrossPlatformCleaned": true
+  },
+  "totalDurationSec": 28,
+  "scenes": [
+    {
+      "sceneNumber": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "segmentType": "3d_cutaway",
+      "visualAction": "Three.js 3D exploded-view cutaway showing the 4 real layers of a UV DTF name sticker floating apart cleanly: (1) Clear Transfer Film, (2) Glossy Protective Varnish, (3) Embossed UV Color Ink, (4) Waterproof Adhesive Base.",
+      "cameraMove": "Smooth 3D orbital arc (-32 deg to +42 deg) with gentle push-in as layers separate vertically.",
+      "onScreenText": "KENAPA TAK TANGGAL BILA BASUH? ✨",
+      "voiceoverLine": "Penat kan botol air dengan kasut sekolah anak asyik tertukar? Tengok dulu kenapa sticker UV DTF ni lain macam tahan dia!",
+      "referenceImageHints": ["photo-2.jpg (layers)", "photo-6.png (specs)"],
+      "imageToVideoPrompt": "[3D CUTAWAY - RENDERED VIA THREE.JS] Vertical 9:16 3D exploded-view cutaway of a raised embossed UV DTF waterproof name sticker. Four clean layers separating smoothly: translucent clear transfer film on top, glossy protective varnish coating, raised UV-printed name graphic layer, and strong waterproof adhesive base. Crisp floating labels, smooth orbital camera sweep, clean dark technical studio backdrop. [COMPLIANCE LOCK: Product-only 3D technical showcase only.]",
+      "negativePrompt": "child, kid, toddler, baby, minor, human face, realistic AI child model, watermark, blurry text"
+    },
+    {
+      "sceneNumber": 2,
+      "startSec": 5,
+      "endSec": 13,
+      "segmentType": "compliant_flatlay",
+      "visualAction": "Real-world tabletop macro shot anchored to photo-5.jpg: adult hand holding a black school shoe upside down/rear angle showing the raised white-outlined embossed UV DTF name sticker neatly adhered on the curved black rubber heel, with light water droplets beading off.",
+      "cameraMove": "Slow handheld close-up push-in showing glossy raised varnish texture on the rubber shoe sole edge.",
+      "onScreenText": "KALIS AIR & TAHAN CALAR RINGAN 💧",
+      "voiceoverLine": "Dia print jenis UV DTF siap lapisan varnish timbul, jadi kalis air dan tahan calar ringan. Dekat getah kasut sekolah hitam pun melekat kemas!",
+      "referenceImageHints": ["photo-5.jpg (closeup_material)", "photo-1.jpg (front)"],
+      "imageToVideoPrompt": "Vertical 9:16, authentic raw iPhone daylight macro video. Strictly anchored to photo-5.jpg showing an adult hand holding a black perforated school shoe from the back heel angle. A neat raised embossed white-outlined UV DTF custom name sticker sits firmly on the matte black curved rubber sole. A gentle splash of clear water beads right off the glossy varnish surface without lifting the edges. Natural Malaysian home tiled floor softly blurred behind. [COMPLIANCE LOCK: Product-only adult hand holding shoe, flat-lay/macro framing only.]",
+      "negativePrompt": "child, kid, toddler, baby, minor, human face, realistic AI child model, morphed shoe, peeling sticker, blurred text, watermark"
+    },
+    {
+      "sceneNumber": 3,
+      "startSec": 13,
+      "endSec": 21,
+      "segmentType": "compliant_flatlay",
+      "visualAction": "Overhead flat-lay pan inspired by photo-3.jpg and photo-4.jpg showing school essentials neatly arranged on a clean light desk: insulated water tumbler, blue zipper pencil case with colored pencils, floral elastic-band notebook, and pens — each labeled with a crisp 4cm x 1.5cm embossed name sticker.",
+      "cameraMove": "Smooth overhead flat-lay glide panning left-to-right across notebook, pencil case, and tumbler, then gentle zoom on the notebook label.",
+      "onScreenText": "TAMPAL • GOSOK • CABUT (TAK PERLU SETERIKA!)",
+      "voiceoverLine": "Saiz 4 kali 1.5 cm, tak payah iron langsung — cuma potong, tampal dekat permukaan bersih, gosok, lepas tu cabut filem plastik jernih. Boleh tampal dekat botol, kotak pensel, buku dan alat tulis!",
+      "referenceImageHints": ["photo-3.jpg (other)", "photo-4.jpg (closeup_material)"],
+      "imageToVideoPrompt": "Vertical 9:16, bright clean minimalist tabletop flat-lay in natural Malaysian daylight. Strictly anchored to photo-3.jpg and photo-4.jpg: a floral hardcover notebook with black elastic strap, a blue zipper pencil case filled with colored pencils, a pastel lilac stainless steel tumbler, and a ballpoint pen neatly arranged on a clean light study desk. Each item displays a crisp small 4cm x 1.5cm raised glossy UV DTF name sticker. Smooth slow overhead slider camera revealing clean adhesion across plastic, metal, fabric, and paper. [COMPLIANCE LOCK: Product-only flat-lay desk showcase only.]",
+      "negativePrompt": "child, kid, toddler, baby, minor, human face, realistic AI child model, distorted logos, messy background, watermark"
+    },
+    {
+      "sceneNumber": 4,
+      "startSec": 21,
+      "endSec": 28,
+      "segmentType": "cta",
+      "visualAction": "Clean tabletop hero flat-lay referencing photo-2.jpg and photo-1.jpg: neat fan of colorful custom sticker sheet styles (cute designs + clean black/white Font A-F samples) beside a labeled water tumbler, leaving clean bottom third for Beg Oren / CTA button.",
+      "cameraMove": "Steady slow pull-back reveal with generous clean space at the bottom edge for platform button overlay.",
+      "onScreenText": "1 SET = 1 NAMA (DM NAMA LEPAS ORDER) 👇",
+      "voiceoverLine": "Banyak pilihan corak comel dengan font hitam atau putih. Satu set untuk satu nama — kalau nak cepat sebelum musim sekolah padat, tekan beg oren kat bawah sekarang!",
+      "referenceImageHints": ["photo-2.jpg (layers)", "photo-6.png (specs)"],
+      "imageToVideoPrompt": "Vertical 9:16, warm bright studio tabletop hero shot. Strictly anchored to photo-2.jpg layout style: neat sticker sheet display showing assorted small 4cm x 1.5cm waterproof name stickers in colorful bold styles and clean black/white typography variations next to a labeled pastel water bottle on a soft neutral desk. Clean uncluttered bottom third reserved for platform CTA button. [COMPLIANCE LOCK: Product-only flat-lay showcase only.]",
+      "negativePrompt": "child, kid, toddler, baby, minor, human face, realistic AI child model, cluttered text, watermark"
+    }
+  ]
+}

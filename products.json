@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "notes": "Edit this file from GitHub on your iPhone to queue products! Items with status 'pending' will be processed automatically by GitHub Actions or `npm run batch`.",
+  "items": [
+    {
+      "id": "demo-filter-showerhead",
+      "slug": "penapis-air-mandi-vitamin-c",
+      "status": "pending",
+      "product": {
+        "shopeeUrl": "https://shopee.com.my/product/123456/789012345",
+        "title": "Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C (Anti Klorin & Karat)",
+        "price": "RM29.90",
+        "specs": [
+          "3-layer filtration: PP cotton sediment filter + Vitamin C gel + Ceramic tourmaline balls",
+          "High-pressure micro-nozzle stainless steel plate (saves up to 30% water)",
+          "Universal G1/2 thread fits standard Malaysian bathroom hoses",
+          "Transparent handle lets you see when the PP filter turns brown"
+        ],
+        "commissionNotes": "AMS Extra Commission 12% — seller active voucher RM3 off min spend RM25",
+        "rawPasteText": "",
+        "referenceImages": [],
+        "containsMinors": false
+      },
+      "config": {
+        "nicheFormat": "everyday_hybrid_3d_ugc",
+        "visualStyle": "3d_technical_cutaway",
+        "language": "bm_santai",
+        "hookStyle": "pain_point",
+        "pacing": "standard_25_30s",
+        "generationEngine": "threejs_auto_render",
+        "aspectRatio": "9:16",
+        "platforms": ["shopee_video", "tiktok", "threads_ig"],
+        "postingMode": "local_export",
+        "threeD": {
+          "preset": "layered_stack",
+          "explodeDistance": 1.35,
+          "durationSeconds": 5,
+          "fps": 30
+        },
+        "voiceover": {
+          "enabled": true,
+          "voice": "ms-MY-YasminNeural",
+          "burnSubtitles": true
+        }
+      }
+    },
+    {
+      "id": "demo-kids-baju-kurung",
+      "slug": "baju-kurung-kapas-budak-raya",
+      "status": "done",
+      "product": {
+        "shopeeUrl": "https://shopee.com.my/product/998877/554433221",
+        "title": "Baju Kurung Moden Cotton Lembut Kanak-Kanak (Koleksi Raya 2026)",
+        "price": "RM59.00",
+        "specs": [
+          "100% breathable Japanese cotton, tidak panas untuk cuaca Malaysia",
+          "Jahitan kemas dengan zip sorok di belakang",
+          "Corak bunga pastel eksklusif & pinggang kain bergetah penuh",
+          "Saiz 2 tahun hingga 12 tahun"
+        ],
+        "commissionNotes": "Shopee Raya Campaign 10% commission",
+        "rawPasteText": "",
+        "referenceImages": [],
+        "containsMinors": true
+      },
+      "config": {
+        "nicheFormat": "kids_compliant_showcase",
+        "visualStyle": "clean_studio",
+        "language": "bm_santai",
+        "hookStyle": "raya_urgency",
+        "pacing": "fast_15s",
+        "generationEngine": "prompt_pack_only",
+        "aspectRatio": "9:16",
+        "platforms": ["shopee_video", "tiktok"],
+        "postingMode": "local_export",
+        "threeD": {
+          "preset": "apparel_showcase",
+          "explodeDistance": 1.0,
+          "durationSeconds": 5,
+          "fps": 30
+        },
+        "voiceover": {
+          "enabled": false,
+          "voice": "ms-MY-YasminNeural",
+          "burnSubtitles": true
+        }
+      }
+    }
+  ]
+}

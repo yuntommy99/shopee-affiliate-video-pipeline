@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-24T14:09:14.124Z",
+  "generatorMode": "offline_template",
+  "productSlug": "penapis-air-mandi-vitamin-c",
+  "product": {
+    "title": "Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C (Anti Klorin & Karat)",
+    "price": "RM29.90",
+    "shopeeUrl": "https://shopee.com.my/product/123456/789012345",
+    "specs": [
+      "3-layer filtration: PP cotton sediment filter + Vitamin C gel + Ceramic tourmaline balls",
+      "High-pressure micro-nozzle stainless steel plate (saves up to 30% water)",
+      "Universal G1/2 thread fits standard Malaysian bathroom hoses",
+      "Transparent handle lets you see when the PP filter turns brown"
+    ],
+    "commissionNotes": "AMS Extra Commission 12% — seller active voucher RM3 off min spend RM25",
+    "referenceImages": []
+  },
+  "effectiveConfig": {
+    "nicheFormat": "everyday_hybrid_3d_ugc",
+    "visualStyle": "3d_technical_cutaway",
+    "language": "bm_santai",
+    "hookStyle": "pain_point",
+    "pacing": "standard_25_30s",
+    "generationEngine": "threejs_auto_render",
+    "aspectRatio": "9:16",
+    "platforms": [
+      "shopee_video",
+      "tiktok",
+      "threads_ig"
+    ],
+    "postingMode": "local_export",
+    "threeD": {
+      "preset": "layered_stack",
+      "explodeDistance": 1.35,
+      "durationSeconds": 5,
+      "fps": 30
+    },
+    "voiceover": {
+      "enabled": true,
+      "voice": "ms-MY-YasminNeural",
+      "burnSubtitles": true
+    }
+  },
+  "compliance": {
+    "containsMinorsFlag": false,
+    "minorKeywordsDetected": [],
+    "minorsGuardrailApplied": false,
+    "overridesApplied": [],
+    "policyWarnings": [],
+    "shopeeAiDisclosureRequired": true,
+    "tiktokCrossPlatformCleaned": true
+  },
+  "totalDurationSec": 28,
+  "scenes": [
+    {
+      "sceneNumber": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "segmentType": "3d_cutaway",
+      "visualAction": "Three.js 3D exploded-view cutaway of Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C (Anti Klorin & Karat), smoothly separating internal layers with floating callout labels showing how it works.",
+      "cameraMove": "Smooth 3D orbital arc (-32° to +42°) with subtle push-in as layers separate.",
+      "onScreenText": "MACAM MANA IA BERFUNGSI? (RM29.90)",
+      "voiceoverLine": "Penat kan tengok masalah sama setiap hari? Cuba tengok Kepala Paip Shower Penapis Air 3-Lapisan Vitam ni dulu!",
+      "referenceImageHints": [
+        "Upload front & material close-up photos in inputs/<slug>/ for strict visual lock"
+      ],
+      "imageToVideoPrompt": "[3D CUTAWAY - RENDERED VIA THREE.JS] Vertical 9:16 3D exploded-view animation of Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C (Anti Klorin & Karat). Matte clay and translucent X-ray cutaway showing internal layers: 3-layer filtration: PP cotton sediment filter + Vitamin C gel + Ceramic tourmaline balls; High-pressure micro-nozzle stainless steel plate (saves up to 30% water); Universal G1/2 thread fits standard Malaysian bathroom hoses. Smooth orbital camera, crisp floating specification lines. Strictly match the exact proportions, colors, and details of \"Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C (Anti Klorin & Karat)\" with zero hallucinated logos, buttons, or extra parts.",
+      "negativePrompt": "distorted logo, morphed fabric pattern, extra fingers, hallucinated buttons or accessories, blurry product details, watermark"
+    },
+    {
+      "sceneNumber": 2,
+      "startSec": 5,
+      "endSec": 13,
+      "segmentType": "ugc_demo",
+      "visualAction": "Hands-on real-world demo showcasing: 3-layer filtration: PP cotton sediment filter + Vitamin C gel + Ceramic tourmaline balls.",
+      "cameraMove": "Close-up handheld demonstration angle.",
+      "onScreenText": "3-layer filtration: PP cotton sediment filte",
+      "voiceoverLine": "Ini bahagian paling penting: 3-layer filtration: PP cotton sediment filter + Vitamin C gel + Ceramic tourmaline balls. Nampak terus beza fungsi dia dari dalam.",
+      "referenceImageHints": [
+        "Upload front & material close-up photos in inputs/<slug>/ for strict visual lock"
+      ],
+      "imageToVideoPrompt": "Vertical 9:16. Technical 3D CAD cutaway visualization, matte clay and translucent X-ray shader layers, clean floating specification callout lines, smooth orbital camera sweep. Authentic real-world demonstration of Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C (Anti Klorin & Karat) in use (3-layer filtration: PP cotton sediment filter + Vitamin C gel + Ceramic tourmaline balls), natural Malaysian household background, realistic physics and lighting. Strictly match the exact proportions, colors, and details of \"Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C (Anti Klorin & Karat)\" with zero hallucinated logos, buttons, or extra parts.",
+      "negativePrompt": "distorted logo, morphed fabric pattern, extra fingers, hallucinated buttons or accessories, blurry product details, watermark"
+    },
+    {
+      "sceneNumber": 3,
+      "startSec": 13,
+      "endSec": 21,
+      "segmentType": "ugc_demo",
+      "visualAction": "Hands-on real-world demo showcasing: High-pressure micro-nozzle stainless steel plate (saves up to 30% water).",
+      "cameraMove": "Over-the-shoulder POV real-use shot.",
+      "onScreenText": "High-pressure micro-nozzle stainless steel p",
+      "voiceoverLine": "Tambahan pula, High-pressure micro-nozzle stainless steel plate (saves up to 30% water). Universal G1/2 thread fits standard Malaysian bathroom hoses — memang praktikal untuk kegunaan harian kat rumah.",
+      "referenceImageHints": [
+        "Upload front & material close-up photos in inputs/<slug>/ for strict visual lock"
+      ],
+      "imageToVideoPrompt": "Vertical 9:16. Technical 3D CAD cutaway visualization, matte clay and translucent X-ray shader layers, clean floating specification callout lines, smooth orbital camera sweep. Authentic real-world demonstration of Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C (Anti Klorin & Karat) in use (High-pressure micro-nozzle stainless steel plate (saves up to 30% water)), natural Malaysian household background, realistic physics and lighting. Strictly match the exact proportions, colors, and details of \"Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C (Anti Klorin & Karat)\" with zero hallucinated logos, buttons, or extra parts.",
+      "negativePrompt": "distorted logo, morphed fabric pattern, extra fingers, hallucinated buttons or accessories, blurry product details, watermark"
+    },
+    {
+      "sceneNumber": 4,
+      "startSec": 21,
+      "endSec": 28,
+      "segmentType": "cta",
+      "visualAction": "Satisfying after-result shot with Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C (Anti Klorin & Karat) placed neatly in frame, thumbs-up / clean reveal leaving lower-third clear for CTA.",
+      "cameraMove": "Steady handheld hero reveal with slight pull-back.",
+      "onScreenText": "CEK HARGA PROMO SEKARANG 👇",
+      "voiceoverLine": "Kalau nak cuba sendiri sebelum harga naik, tekan beg oren kat bawah sekarang ya!",
+      "referenceImageHints": [
+        "Upload front & material close-up photos in inputs/<slug>/ for strict visual lock"
+      ],
+      "imageToVideoPrompt": "Vertical 9:16. Technical 3D CAD cutaway visualization, matte clay and translucent X-ray shader layers, clean floating specification callout lines, smooth orbital camera sweep. Clean real-world after-result tabletop shot of Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C (Anti Klorin & Karat) in everyday Malaysian home environment, crisp product visibility, warm natural lighting. Strictly match the exact proportions, colors, and details of \"Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C (Anti Klorin & Karat)\" with zero hallucinated logos, buttons, or extra parts.",
+      "negativePrompt": "distorted logo, morphed fabric pattern, extra fingers, hallucinated buttons or accessories, blurry product details, watermark"
+    }
+  ]
+}

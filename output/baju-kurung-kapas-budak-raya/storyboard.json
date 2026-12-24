@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-24T14:09:14.133Z",
+  "generatorMode": "offline_template",
+  "productSlug": "baju-kurung-kapas-budak-raya",
+  "product": {
+    "title": "Baju Kurung Moden Cotton Lembut Kanak-Kanak (Koleksi Raya 2026)",
+    "price": "RM59.00",
+    "shopeeUrl": "https://shopee.com.my/product/998877/554433221",
+    "specs": [
+      "100% breathable Japanese cotton, tidak panas untuk cuaca Malaysia",
+      "Jahitan kemas dengan zip sorok di belakang",
+      "Corak bunga pastel eksklusif & pinggang kain bergetah penuh",
+      "Saiz 2 tahun hingga 12 tahun"
+    ],
+    "commissionNotes": "Shopee Raya Campaign 10% commission",
+    "referenceImages": []
+  },
+  "effectiveConfig": {
+    "nicheFormat": "kids_compliant_showcase",
+    "visualStyle": "clean_studio",
+    "language": "bm_santai",
+    "hookStyle": "raya_urgency",
+    "pacing": "fast_15s",
+    "generationEngine": "prompt_pack_only",
+    "aspectRatio": "9:16",
+    "platforms": [
+      "shopee_video",
+      "tiktok"
+    ],
+    "postingMode": "local_export",
+    "threeD": {
+      "preset": "apparel_showcase",
+      "explodeDistance": 1,
+      "durationSeconds": 5,
+      "fps": 30
+    },
+    "voiceover": {
+      "enabled": false,
+      "voice": "ms-MY-YasminNeural",
+      "burnSubtitles": true
+    }
+  },
+  "compliance": {
+    "containsMinorsFlag": true,
+    "minorKeywordsDetected": [
+      "kanak-kanak"
+    ],
+    "minorsGuardrailApplied": true,
+    "overridesApplied": [],
+    "policyWarnings": [],
+    "shopeeAiDisclosureRequired": true,
+    "tiktokCrossPlatformCleaned": true
+  },
+  "totalDurationSec": 15,
+  "scenes": [
+    {
+      "sceneNumber": 1,
+      "startSec": 0,
+      "endSec": 3,
+      "segmentType": "compliant_flatlay",
+      "visualAction": "Clean overhead flat-lay of Baju Kurung Moden Cotton Lembut Kanak-Kanak (Koleksi Raya 2026) laid neatly on warm linen surface with dynamic zoom-in and animated spec badge.",
+      "cameraMove": "Smooth top-down push-in zoom with gentle 15° tilt reveal.",
+      "onScreenText": "Baju Kurung Moden Cotton Lembut  • RM59.00",
+      "voiceoverLine": "Jangan beli lambat sebelum stok saiz habis! Tengok Baju Kurung Moden Cotton Lembut Kanak-Kanak ni sebelum terlambat.",
+      "referenceImageHints": [
+        "Upload front & material close-up photos in inputs/<slug>/ for strict visual lock"
+      ],
+      "imageToVideoPrompt": "Vertical 9:16. Minimalist warm-neutral studio tabletop, soft diffused window shadows, matte alabaster backdrop, crisp macro focus on product texture and finish. Dynamic overhead flat-lay showcase of Baju Kurung Moden Cotton Lembut garment on clean wooden hanger / flat-lay studio display (Koleksi Raya 2026) arranged neatly on warm neutral linen table, soft natural daylight, crisp focus on stitching and pattern. Strictly match the exact proportions, colors, and details of \"Baju Kurung Moden Cotton Lembut garment on clean wooden hanger / flat-lay studio display (Koleksi Raya 2026)\" with zero hallucinated logos, buttons, or extra parts. [COMPLIANCE LOCK: Product-only flat-lay, invisible mannequin, wooden hanger, or tabletop macro showcase only.]",
+      "negativePrompt": "child, kid, toddler, baby, infant, minor, human face, realistic AI child model, boy, girl, distorted fabric, morphed pattern, watermark"
+    },
+    {
+      "sceneNumber": 2,
+      "startSec": 3,
+      "endSec": 8,
+      "segmentType": "compliant_flatlay",
+      "visualAction": "Extreme macro pan across fabric weave, seams, and material quality (100% breathable Japanese cotton, tidak panas untuk cuaca Malaysia).",
+      "cameraMove": "Slow horizontal macro slider glide across material.",
+      "onScreenText": "100% breathable Japanese cotton, tidak pan",
+      "voiceoverLine": "Tengok susunan dan kemasan dia dekat-dekat: 100% breathable Japanese cotton, tidak panas untuk cuaca Malaysia. Kain dan material memang nampak kemas.",
+      "referenceImageHints": [
+        "Upload front & material close-up photos in inputs/<slug>/ for strict visual lock"
+      ],
+      "imageToVideoPrompt": "Vertical 9:16. Minimalist warm-neutral studio tabletop, soft diffused window shadows, matte alabaster backdrop, crisp macro focus on product texture and finish. Extreme macro pan across fabric weave, seams, and material quality (100% breathable Japanese cotton, tidak panas untuk cuaca Malaysia). Strictly match the exact proportions, colors, and details of \"Baju Kurung Moden Cotton Lembut garment on clean wooden hanger / flat-lay studio display (Koleksi Raya 2026)\" with zero hallucinated logos, buttons, or extra parts. [COMPLIANCE LOCK: Product-only flat-lay, invisible mannequin, wooden hanger, or tabletop macro showcase only.]",
+      "negativePrompt": "child, kid, toddler, baby, infant, minor, human face, realistic AI child model, boy, girl, distorted fabric, morphed pattern, watermark"
+    },
+    {
+      "sceneNumber": 3,
+      "startSec": 8,
+      "endSec": 12,
+      "segmentType": "compliant_flatlay",
+      "visualAction": "Invisible mannequin / wooden hanger 45° turntable presentation highlighting cutting, silhouette, and finish (Jahitan kemas dengan zip sorok di belakang).",
+      "cameraMove": "Smooth 45° orbit pan around garment on wooden hanger.",
+      "onScreenText": "Jahitan kemas dengan zip sorok di belakang",
+      "voiceoverLine": "Tambahan pula, Jahitan kemas dengan zip sorok di belakang. Corak bunga pastel eksklusif & pinggang kain bergetah penuh — memang praktikal untuk kegunaan harian kat rumah.",
+      "referenceImageHints": [
+        "Upload front & material close-up photos in inputs/<slug>/ for strict visual lock"
+      ],
+      "imageToVideoPrompt": "Vertical 9:16. Minimalist warm-neutral studio tabletop, soft diffused window shadows, matte alabaster backdrop, crisp macro focus on product texture and finish. Invisible mannequin / wooden hanger 45° turntable presentation highlighting cutting, silhouette, and finish (Jahitan kemas dengan zip sorok di belakang). Strictly match the exact proportions, colors, and details of \"Baju Kurung Moden Cotton Lembut garment on clean wooden hanger / flat-lay studio display (Koleksi Raya 2026)\" with zero hallucinated logos, buttons, or extra parts. [COMPLIANCE LOCK: Product-only flat-lay, invisible mannequin, wooden hanger, or tabletop macro showcase only.]",
+      "negativePrompt": "child, kid, toddler, baby, infant, minor, human face, realistic AI child model, boy, girl, distorted fabric, morphed pattern, watermark"
+    },
+    {
+      "sceneNumber": 4,
+      "startSec": 12,
+      "endSec": 15,
+      "segmentType": "cta",
+      "visualAction": "Clean product hero shot on minimalist display stand / folded flat-lay with bold price badge and call-to-action space at bottom.",
+      "cameraMove": "Slow pull-back hero reveal leaving clean lower-third negative space for caption/CTA.",
+      "onScreenText": "STOK TERHAD • RM59.00 👇",
+      "voiceoverLine": "Kalau nak cuba sendiri sebelum harga naik, tekan beg oren kat bawah sekarang ya!",
+      "referenceImageHints": [
+        "Upload front & material close-up photos in inputs/<slug>/ for strict visual lock"
+      ],
+      "imageToVideoPrompt": "Vertical 9:16. Minimalist warm-neutral studio tabletop, soft diffused window shadows, matte alabaster backdrop, crisp macro focus on product texture and finish. Clean tabletop hero display of Baju Kurung Moden Cotton Lembut garment on clean wooden hanger / flat-lay studio display (Koleksi Raya 2026) neatly folded/styled with subtle warm shadow and clean bottom framing for platform button overlay. Strictly match the exact proportions, colors, and details of \"Baju Kurung Moden Cotton Lembut garment on clean wooden hanger / flat-lay studio display (Koleksi Raya 2026)\" with zero hallucinated logos, buttons, or extra parts. [COMPLIANCE LOCK: Product-only flat-lay, invisible mannequin, wooden hanger, or tabletop macro showcase only.]",
+      "negativePrompt": "child, kid, toddler, baby, infant, minor, human face, realistic AI child model, boy, girl, distorted fabric, morphed pattern, watermark"
+    }
+  ]
+}

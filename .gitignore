@@ -1,0 +1,15 @@
+node_modules/
+ui/node_modules/
+ui/dist/
+dist/
+.env
+.env.local
+.DS_Store
+Thumbs.db
+*.log
+output/*/media/*.mp4
+output/*/media/*.webm
+output/*/media/*.mp3
+output/*/media/frames/
+!output/.gitkeep
+!inputs/.gitkeep

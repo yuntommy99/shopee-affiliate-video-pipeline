@@ -1,0 +1,14 @@
+Third-Party Attribution & License Notice
+========================================
+
+This project adapts multi-agent commercial strategy, deterministic QA validation,
+6 compliance-safe hook formulas, fail-closed pre-flight publishing gates (PF-01..PF-05),
+product cooldown deduplication, and append-only API cost tracking concepts from:
+
+  Tiktok-Agentic-Video (https://github.com/Vanszs/Tiktok-Agentic-Video)
+  Copyright (c) 2026 Vanszs
+  Licensed under the MIT License.
+
+All adapted modules have been rewritten natively in TypeScript and localized for
+Malaysia (MYR price tiers, MYT peak posting slots, Bahasa Melayu Santai / Manglish /
+English hooks, Shopee Video Kids/Minors compliance guardrails, and Three.js 3D cutaways).

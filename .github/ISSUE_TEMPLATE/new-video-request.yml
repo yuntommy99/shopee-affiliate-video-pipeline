@@ -1,0 +1,177 @@
+name: New Affiliate Video Request
+description: Submit a Shopee product from your iPhone or browser to auto-generate prompts, 3D cutaway video, Malay voiceover, and safe captions!
+title: "[Video] "
+labels: ["video-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill in the boxes below and tap **Submit new issue**. GitHub Actions will automatically build your production pack and reply right here with your captions, prompts, and video download link!
+
+  - type: input
+    id: shopee_url
+    attributes:
+      label: Shopee Product URL
+      placeholder: https://shopee.com.my/...
+    validations:
+      required: false
+
+  - type: input
+    id: product_title
+    attributes:
+      label: Product Title
+      placeholder: e.g. Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C
+    validations:
+      required: true
+
+  - type: input
+    id: price
+    attributes:
+      label: Price (RM)
+      placeholder: e.g. RM29.90
+    validations:
+      required: false
+
+  - type: textarea
+    id: smart_paste
+    attributes:
+      label: Smart Paste (Optional — Paste Copied Shopee Text)
+      description: Paste copied share text or product description straight from the Shopee app.
+      placeholder: Paste raw Shopee text here...
+
+  - type: textarea
+    id: specs
+    attributes:
+      label: Key Specs / Features (One per line)
+      description: Used for voiceover talking points AND Three.js 3D exploded layer labels!
+      placeholder: |
+        3-layer filtration: PP cotton + Vitamin C + ceramic balls
+        High-pressure stainless steel micro-nozzle
+        Universal G1/2 thread for Malaysian hoses
+
+  - type: input
+    id: commission_notes
+    attributes:
+      label: Seller / AMS Commission & Voucher Notes
+      placeholder: e.g. AMS Extra Commission 12%, RM3 voucher active
+
+  - type: textarea
+    id: photos
+    attributes:
+      label: Product Reference Photos
+      description: Tap the paperclip / attach icon below on iPhone to attach real product photos (front, back, fabric close-up, layers). AI uses these so fabric/details do not morph!
+
+  - type: checkboxes
+    id: compliance
+    attributes:
+      label: Compliance Guardrail
+      description: Required for Shopee Video AI UGC policy compliance.
+      options:
+        - label: Contains Minors / Kids Product (Auto-disables realistic AI child/human models and switches to compliant flat-lay / mannequin / macro templates)
+
+  - type: dropdown
+    id: niche_format
+    attributes:
+      label: Content Niche & Video Format
+      options:
+        - Everyday Problem-Solver (Hybrid 3D + UGC)
+        - Raya Fashion / Apparel (Image-Anchored Realism)
+        - Pure UGC Product Demo
+        - Kids / Compliant Showcase (No AI Minors)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: visual_style
+    attributes:
+      label: Visual & Camera Style
+      options:
+        - Raw iPhone UGC (Handheld Malaysian daylight)
+        - Clean Studio / Minimalist
+        - Cinematic 35mm Film
+        - 3D Technical Cutaway (Matte clay / X-ray in Three.js)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - Bahasa Melayu (Santai / Casual)
+        - Manglish (BM + English)
+        - English (Global)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: hook_style
+    attributes:
+      label: Hook Style
+      options:
+        - Pain-Point ("Penat tengok...")
+        - Curiosity / Myth-Bust
+        - Direct Visual Proof
+        - Raya Urgency ("Jangan beli lambat...")
+    validations:
+      required: true
+
+  - type: dropdown
+    id: pacing
+    attributes:
+      label: Voiceover Speed & Pacing
+      options:
+        - Standard Explainer (25-30s)
+        - Fast TikTok/Shopee (15s)
+        - Detailed Review (45s)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: engine
+    attributes:
+      label: Video Generation & Rendering Engine
+      options:
+        - Three.js Auto-Render Module + Prompt Pack (Recommended)
+        - Prompt Pack Only (Google Flow / Veo / Kling)
+        - Automated API Generation (Gemini + Veo + Three.js)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: threed_preset
+    attributes:
+      label: 3D Cutaway Shape Preset (If using 3D)
+      options:
+        - Layered Stack (Filters, Pads, Cookware)
+        - Bottle / Spray / Dispenser
+        - Box / Gadget / Appliance
+        - Apparel / Flat-Lay Card Fan
+
+  - type: dropdown
+    id: aspect_ratio
+    attributes:
+      label: Aspect Ratio
+      options:
+        - 9:16 Vertical (1080x1920)
+        - 4:5 Feed (1080x1350)
+
+  - type: checkboxes
+    id: platforms
+    attributes:
+      label: Target Platforms
+      description: Pick one or multiple platforms. TikTok captions automatically strip Shopee/Beg Oren mentions.
+      options:
+        - label: Shopee Video (Orange Bag CTA + AI-Label Reminder)
+        - label: TikTok (Clean, no Shopee mention)
+        - label: Threads / IG Reels (Link-in-caption copy)
+
+  - type: dropdown
+    id: voiceover
+    attributes:
+      label: Voiceover & Burned-in Subtitles
+      options:
+        - Auto Neural Voice (Yasmin Female MY) + Burned-in Subtitles
+        - Auto Neural Voice (Osman Male MY) + Burned-in Subtitles
+        - Auto Neural Voice (No burned-in subtitles, SRT only)
+        - No Voiceover Audio (SRT subtitles & script text only)

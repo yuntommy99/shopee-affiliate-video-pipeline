@@ -1,0 +1,37 @@
+{
+  "name": "shopee-affiliate-video-pipeline",
+  "version": "1.0.0",
+  "description": "Local-first & GitHub Actions AI video production pipeline for Shopee Video, TikTok, and Threads/IG Reels affiliates.",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/server/index.ts",
+    "dev": "tsx watch src/server/index.ts",
+    "cli": "tsx src/cli/index.ts",
+    "batch": "tsx src/cli/index.ts batch",
+    "render-3d": "tsx src/cli/index.ts render-3d",
+    "parse-issue": "tsx src/cli/index.ts parse-issue",
+    "build:server": "tsc --noEmit",
+    "build:ui": "npm --prefix ui run build",
+    "build": "npm run build:server && npm run build:ui",
+    "setup": "npm install && npm --prefix ui install && npm run build:ui"
+  },
+  "dependencies": {
+    "@google/genai": "^1.28.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "msedge-tts": "^1.2.4",
+    "multer": "^1.4.5-lts.1",
+    "playwright-core": "^1.51.1",
+    "three": "^0.174.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/multer": "^1.4.12",
+    "@types/node": "^22.13.5",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}

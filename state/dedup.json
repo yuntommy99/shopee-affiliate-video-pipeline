@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "products": {
+    "https://s.shopee.com.my/5qAlqBVyo2": {
+      "lastUsedAt": "2026-12-24T16:32:52.975Z",
+      "runCount": 1,
+      "lastRunId": "run-sticker-test"
+    }
+  }
+}

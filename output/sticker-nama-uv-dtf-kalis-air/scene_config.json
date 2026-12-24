@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0",
+  "productTitle": "Sticker Nama UV DTF Kalis Air (4cm × 1.5cm)",
+  "preset": "layered_stack",
+  "aspectRatio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationSeconds": 5,
+  "explodeDistance": 1.35,
+  "backgroundColor": "#14171f",
+  "accentColor": "#ee4d2d",
+  "shaderStyle": "xray_cutaway",
+  "cameraPath": {
+    "startAngleDeg": -32,
+    "endAngleDeg": 42,
+    "elevationDeg": 22,
+    "zoomStart": 5.4,
+    "zoomEnd": 4.3
+  },
+  "layers": [
+    {
+      "id": "layer_1",
+      "name": "Clear Transfer Film",
+      "subtitle": "Tampal, gosok & cabut — tak perlu heat press",
+      "color": "#94a3b8",
+      "material": "translucent_xray",
+      "thickness": 0.14
+    },
+    {
+      "id": "layer_2",
+      "name": "Protective Gloss Varnish",
+      "subtitle": "Kalis air & tahan calar ringan (mild-scratch proof)",
+      "color": "#38bdf8",
+      "material": "gloss_acrylic",
+      "thickness": 0.22
+    },
+    {
+      "id": "layer_3",
+      "name": "Embossed UV Color Ink",
+      "subtitle": "Cetakan timbul tajam — corak comel & Font A–F",
+      "color": "#ee4d2d",
+      "material": "matte_clay",
+      "thickness": 0.26,
+      "textureImage": "photo-2.jpg"
+    },
+    {
+      "id": "layer_4",
+      "name": "Waterproof Adhesive Base",
+      "subtitle": "Melekat kemas di kasut, botol, buku & kotak pensel",
+      "color": "#2a9d8f",
+      "material": "brushed_metal",
+      "thickness": 0.2,
+      "textureImage": "photo-5.jpg"
+    }
+  ],
+  "calloutBadge": "UV DTF • 4cm × 1.5cm"
+}

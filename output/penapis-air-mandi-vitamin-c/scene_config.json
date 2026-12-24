@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0",
+  "productTitle": "Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C (Anti Klorin & Karat)",
+  "preset": "layered_stack",
+  "aspectRatio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationSeconds": 5,
+  "explodeDistance": 1.35,
+  "backgroundColor": "#14171f",
+  "accentColor": "#ee4d2d",
+  "shaderStyle": "xray_cutaway",
+  "cameraPath": {
+    "startAngleDeg": -32,
+    "endAngleDeg": 42,
+    "elevationDeg": 22,
+    "zoomStart": 5.4,
+    "zoomEnd": 4.3
+  },
+  "layers": [
+    {
+      "id": "layer_1",
+      "name": "3",
+      "subtitle": "layer filtration -  PP cotton sediment filter + Vitamin C gel + ",
+      "color": "#e85d3f",
+      "material": "translucent_xray",
+      "thickness": 0.36
+    },
+    {
+      "id": "layer_2",
+      "name": "High",
+      "subtitle": "pressure micro - nozzle stainless steel plate (saves up to 30% w",
+      "color": "#f4a261",
+      "material": "matte_clay",
+      "thickness": 0.28
+    },
+    {
+      "id": "layer_3",
+      "name": "Universal G1/2 thread fits standar",
+      "subtitle": "Universal G1/2 thread fits standard Malaysian bathroom hoses",
+      "color": "#2a9d8f",
+      "material": "brushed_metal",
+      "thickness": 0.28
+    },
+    {
+      "id": "layer_4",
+      "name": "Transparent handle lets you see wh",
+      "subtitle": "Transparent handle lets you see when the PP filter turns brown",
+      "color": "#264653",
+      "material": "gloss_acrylic",
+      "thickness": 0.28
+    }
+  ],
+  "calloutBadge": "RM29.90 • 4-Layer Breakdown"
+}
