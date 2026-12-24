@@ -1,6 +1,6 @@
 # Image-to-Video Prompt Pack: Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C (Anti Klorin & Karat)
 
-- **Generated:** 2026-12-24T14:09:14.124Z (`offline_template`)
+- **Generated:** 2026-12-24T16:42:12.480Z (`offline_template`)
 - **Format:** `everyday_hybrid_3d_ugc` | **Visual Style:** `3d_technical_cutaway`
 - **Aspect Ratio:** `9:16` | **Total Length:** ~28s
 - **Price:** RM29.90
@@ -15,7 +15,7 @@
 
 - **Camera Move:** Smooth 3D orbital arc (-32° to +42°) with subtle push-in as layers separate.
 - **On-Screen Text:** MACAM MANA IA BERFUNGSI? (RM29.90)
-- **Voiceover (bm_santai):** "Penat kan tengok masalah sama setiap hari? Cuba tengok Kepala Paip Shower Penapis Air 3-Lapisan Vitam ni dulu!"
+- **Voiceover (bm_santai):** "Eh, tunggu dulu! Sebelum checkout, tengok detail Kepala Paip Shower Penapis Air 3-Lapisan Vit ni dulu."
 - **Reference Image Anchor:** Upload front & material close-up photos in inputs/<slug>/ for strict visual lock
 
 **Copy-Paste Prompt (Google Flow / Veo / Kling):**

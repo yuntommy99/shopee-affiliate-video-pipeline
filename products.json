@@ -5,7 +5,7 @@
     {
       "id": "demo-filter-showerhead",
       "slug": "penapis-air-mandi-vitamin-c",
-      "status": "pending",
+      "status": "done",
       "product": {
         "shopeeUrl": "https://shopee.com.my/product/123456/789012345",
         "title": "Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C (Anti Klorin & Karat)",
@@ -29,7 +29,11 @@
         "pacing": "standard_25_30s",
         "generationEngine": "threejs_auto_render",
         "aspectRatio": "9:16",
-        "platforms": ["shopee_video", "tiktok", "threads_ig"],
+        "platforms": [
+          "shopee_video",
+          "tiktok",
+          "threads_ig"
+        ],
         "postingMode": "local_export",
         "threeD": {
           "preset": "layered_stack",
@@ -42,7 +46,9 @@
           "voice": "ms-MY-YasminNeural",
           "burnSubtitles": true
         }
-      }
+      },
+      "force": false,
+      "lastRunAt": "2026-12-24T16:43:42.988Z"
     },
     {
       "id": "demo-kids-baju-kurung",
@@ -71,11 +77,14 @@
         "pacing": "fast_15s",
         "generationEngine": "prompt_pack_only",
         "aspectRatio": "9:16",
-        "platforms": ["shopee_video", "tiktok"],
+        "platforms": [
+          "shopee_video",
+          "tiktok"
+        ],
         "postingMode": "local_export",
         "threeD": {
           "preset": "apparel_showcase",
-          "explodeDistance": 1.0,
+          "explodeDistance": 1,
           "durationSeconds": 5,
           "fps": 30
         },

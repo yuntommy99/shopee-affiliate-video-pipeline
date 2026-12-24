@@ -42,12 +42,16 @@ Link produk ada di Beg Oren 🧡 Harga semasa sekitar RM29.90 (jangan lupa claim
 
 **Caption (Ready to Copy & Paste):**
 ```text
-Penat kan tengok masalah sama setiap hari? Cuba tengok Kepala Paip Shower Penapis Air 3-Lapisan Vitam ni dulu! Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C (Anti Klorin & Karat) (RM29.90)
+Penat kan tengok masalah sama setiap hari? Cuba tengok Kepala Paip Shower Penapis Air 3-Lapisan Vitam ni dulu!
+
+Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C (Anti Klorin & Karat) (RM29.90)
 • 3-layer filtration: PP cotton sediment filter + Vitamin C gel + Ceramic tourmaline balls
 • High-pressure micro-nozzle stainless steel plate (saves up to 30% water)
-• Universal G1/2 thread fits standard Malaysian bathroom hoses Memang berbaloi untuk kegunaan harian. Korang pernah cuba benda macam ni? Komen kat bawah!
+• Universal G1/2 thread fits standard Malaysian bathroom hoses
 
-#TikTokMalaysia #RacunTikTok #FYP #BarangBestMY #ReviewJujur
+Memang berbaloi untuk kegunaan harian. Korang pernah cuba benda macam ni? Komen kat bawah!
+
+#TikTokMalaysia #RacunTikTok #BarangBestMY #ReviewJujur #TipsRumahMY
 ```
 
 **Pinned Comment:**

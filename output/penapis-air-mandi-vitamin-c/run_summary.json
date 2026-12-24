@@ -1,0 +1,51 @@
+{
+  "runId": "run-726e7326",
+  "slug": "penapis-air-mandi-vitamin-c",
+  "outputDir": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/penapis-air-mandi-vitamin-c",
+  "generatorMode": "offline_template",
+  "files": {
+    "storyboardJson": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/penapis-air-mandi-vitamin-c/storyboard.json",
+    "videoPromptsMd": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/penapis-air-mandi-vitamin-c/video_prompts.md",
+    "sceneConfigJson": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/penapis-air-mandi-vitamin-c/scene_config.json",
+    "captionsAndCopyMd": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/penapis-air-mandi-vitamin-c/captions_and_copy.md",
+    "variationsAbTestMd": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/penapis-air-mandi-vitamin-c/variations_ab_test.md",
+    "publishBundleDir": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/penapis-air-mandi-vitamin-c/publish_bundle",
+    "rendered3dVideo": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/penapis-air-mandi-vitamin-c/media/3d_cutaway.mp4",
+    "veoVideos": [],
+    "subtitlesSrt": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/penapis-air-mandi-vitamin-c/media/subtitles.srt",
+    "subtitlesAss": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/penapis-air-mandi-vitamin-c/media/subtitles.ass",
+    "stitchScriptSh": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/penapis-air-mandi-vitamin-c/media/stitch.sh",
+    "finalStitchedVideo": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/penapis-air-mandi-vitamin-c/media/final_9x16.mp4"
+  },
+  "preflightPassed": true,
+  "winningVariation": "C",
+  "estimatedCostUsd": 0,
+  "compliance": {
+    "containsMinorsFlag": false,
+    "minorKeywordsDetected": [],
+    "minorsGuardrailApplied": false,
+    "overridesApplied": [],
+    "policyWarnings": [],
+    "shopeeAiDisclosureRequired": true,
+    "tiktokCrossPlatformCleaned": true
+  },
+  "logs": [
+    "[Supervisor] Initialized run-726e7326",
+    "Parsed Shopee IDs (shop: 123456, item: 789012345).",
+    "[Intake] Product \"Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C (Anti Klorin & Karat)\" -> slug \"penapis-air-mandi-vitamin-c\" (0 reference photo(s)).",
+    "[Researcher] MYR PriceTier=mid (RM29.9), Awareness=most_aware, Archetype=malaysian_apparel_raya",
+    "[Strategist] Recommended 28s (problem_demo), MYT Slot=\"8:30 PM MYT (Prime Evening Scroll / Buka-Malam Window)\", Hooks=[negative_hook, curiosity_gap, pattern_interrupt]",
+    "[Supervisor QA] Selected Winning Variation C (passed=true)",
+    "GEMINI_API_KEY not set — running in built-in Offline Template Mode.",
+    "Generated Three.js scene_config.json.",
+    "[Publisher Gate] ALL PF-01..PF-05 gates PASSED -> exported publish_bundle/",
+    "Launching headless Chromium for Three.js 1080x1920 cutaway (5s @ 30fps)...",
+    "Rendered Three.js MP4 clip: 3d_cutaway.mp4",
+    "Generated timed subtitles: subtitles.srt & styled subtitles.ass",
+    "Voiceover TTS skipped (Connect Error: [object Object]). On GitHub Actions or any internet-connected machine, msedge-tts will generate voiceover.mp3 automatically.",
+    "Generated reusable FFmpeg stitch script (-14 LUFS + ASS/SRT): stitch.sh",
+    "Running FFmpeg stitch (1 clip(s), audio=false, burnSubtitles=true)...",
+    "Stitched final video: final_9x16.mp4",
+    "[Cost Ledger] Recorded run cost: $0.0000 (offline_template)."
+  ]
+}

@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Auto-generated FFmpeg stitch script for Shopee / TikTok / IG Reels
+# Auto-generated FFmpeg stitch script for Shopee Video / TikTok / IG Reels
 # Product: Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C (Anti Klorin & Karat)
-# Output:  final_9x16.mp4 (1080x1920)
+# Output:  final_9x16.mp4 (1080x1920, -14 LUFS audio, ASS/SRT safe-zone captions)
 
 DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$DIR"
@@ -15,6 +15,7 @@ fi
 
 # Collect input clips (3D cutaway first, then any generated or manually dropped UGC clips)
 CLIPS=()
+[ -f "3d_cutaway.mp4" ] && CLIPS+=("3d_cutaway.mp4")
 for f in ugc_scene_*.mp4 veo_scene_*.mp4; do
   [ -f "$f" ] || continue
   skip=false
@@ -40,10 +41,15 @@ done
 ffmpeg -y -f concat -safe 0 -i "$NORM_LIST" -c copy stitched_raw.mp4
 
 VF_FILTER="scale=1080:1920"
-if [ -f "subtitles.srt" ]; then VF_FILTER="subtitles=subtitles.srt:force_style='FontName=Arial,FontSize=18,Bold=1,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BorderStyle=1,Outline=2,Shadow=1,Alignment=2,MarginV=120'"; fi
+if [ -f "subtitles.ass" ]; then
+  VF_FILTER="ass=subtitles.ass"
+elif [ -f "subtitles.srt" ]; then
+  VF_FILTER="subtitles=subtitles.srt:force_style='FontName=Arial,FontSize=18,Bold=1,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BorderStyle=1,Outline=2,Shadow=1,Alignment=2,MarginV=120'"
+fi
 
+# Normalize voiceover to broadcast -14 LUFS loudness standard (TikTok / Shopee Video)
 if [ -f "voiceover.mp3" ]; then
-  ffmpeg -y -i stitched_raw.mp4 -i voiceover.mp3 -vf "$VF_FILTER" -map 0:v:0 -map 1:a:0 -c:v libx264 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart "final_9x16.mp4"
+  ffmpeg -y -i stitched_raw.mp4 -i voiceover.mp3 -vf "$VF_FILTER" -af "loudnorm=I=-14:TP=-1.5:LRA=11" -map 0:v:0 -map 1:a:0 -c:v libx264 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart "final_9x16.mp4"
 else
   ffmpeg -y -i stitched_raw.mp4 -vf "$VF_FILTER" -c:v libx264 -pix_fmt yuv420p -movflags +faststart "final_9x16.mp4"
 fi

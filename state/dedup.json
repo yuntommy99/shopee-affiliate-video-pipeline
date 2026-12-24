@@ -5,6 +5,11 @@
       "lastUsedAt": "2026-12-24T16:32:52.975Z",
       "runCount": 1,
       "lastRunId": "run-sticker-test"
+    },
+    "https://shopee.com.my/product/123456/789012345": {
+      "lastUsedAt": "2026-12-24T16:43:42.987Z",
+      "runCount": 1,
+      "lastRunId": "run-726e7326"
     }
   }
 }

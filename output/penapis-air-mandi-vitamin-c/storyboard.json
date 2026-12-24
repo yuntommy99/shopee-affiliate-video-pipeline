@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-24T14:09:14.124Z",
+  "generatedAt": "2026-12-24T16:42:12.480Z",
   "generatorMode": "offline_template",
   "productSlug": "penapis-air-mandi-vitamin-c",
   "product": {
@@ -61,7 +61,7 @@
       "visualAction": "Three.js 3D exploded-view cutaway of Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C (Anti Klorin & Karat), smoothly separating internal layers with floating callout labels showing how it works.",
       "cameraMove": "Smooth 3D orbital arc (-32° to +42°) with subtle push-in as layers separate.",
       "onScreenText": "MACAM MANA IA BERFUNGSI? (RM29.90)",
-      "voiceoverLine": "Penat kan tengok masalah sama setiap hari? Cuba tengok Kepala Paip Shower Penapis Air 3-Lapisan Vitam ni dulu!",
+      "voiceoverLine": "Eh, tunggu dulu! Sebelum checkout, tengok detail Kepala Paip Shower Penapis Air 3-Lapisan Vit ni dulu.",
       "referenceImageHints": [
         "Upload front & material close-up photos in inputs/<slug>/ for strict visual lock"
       ],
