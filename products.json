@@ -5,7 +5,7 @@
     {
       "id": "issue-1-rojeco-2l-pet-auto",
       "slug": "rojeco-2l-pet-automatic-feeder-wifi-can-be-timed",
-      "status": "done",
+      "status": "pending",
       "product": {
         "shopeeUrl": "https://s.shopee.com.my/gSfqR0ux1",
         "title": "ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Quantitative WAutomatic Pet Feeder",
@@ -83,7 +83,7 @@
           "burnSubtitles": true
         }
       },
-      "force": false,
+      "force": true,
       "lastRunAt": "2026-12-24T18:02:35.867Z"
     },
     {
