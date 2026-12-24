@@ -3,9 +3,95 @@
   "notes": "Edit this file from GitHub on your iPhone to queue products! Items with status 'pending' will be processed automatically by GitHub Actions or `npm run batch`.",
   "items": [
     {
+      "id": "issue-1-rojeco-2l-pet-auto",
+      "slug": "rojeco-2l-pet-automatic-feeder-wifi-can-be-timed",
+      "status": "done",
+      "product": {
+        "shopeeUrl": "https://s.shopee.com.my/gSfqR0ux1",
+        "title": "ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Quantitative WAutomatic Pet Feeder",
+        "price": "",
+        "specs": [],
+        "commissionNotes": "",
+        "rawPasteText": "",
+        "referenceImages": [
+          {
+            "path": "inputs/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/photo_1.jpg",
+            "label": "photo_1.jpg",
+            "role": "front"
+          },
+          {
+            "path": "inputs/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/photo_2.jpg",
+            "label": "photo_2.jpg",
+            "role": "closeup_material"
+          },
+          {
+            "path": "inputs/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/photo_3.jpg",
+            "label": "photo_3.jpg",
+            "role": "other"
+          },
+          {
+            "path": "inputs/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/photo_4.jpg",
+            "label": "photo_4.jpg",
+            "role": "other"
+          },
+          {
+            "path": "inputs/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/photo_5.jpg",
+            "label": "photo_5.jpg",
+            "role": "other"
+          },
+          {
+            "path": "inputs/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/photo_6.jpg",
+            "label": "photo_6.jpg",
+            "role": "other"
+          },
+          {
+            "path": "inputs/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/photo_7.jpg",
+            "label": "photo_7.jpg",
+            "role": "other"
+          },
+          {
+            "path": "inputs/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/photo_8.jpg",
+            "label": "photo_8.jpg",
+            "role": "other"
+          }
+        ],
+        "containsMinors": false
+      },
+      "config": {
+        "nicheFormat": "everyday_hybrid_3d_ugc",
+        "visualStyle": "raw_iphone_ugc",
+        "language": "bm_santai",
+        "hookStyle": "pain_point",
+        "pacing": "standard_25_30s",
+        "generationEngine": "threejs_auto_render",
+        "aspectRatio": "9:16",
+        "platforms": [
+          "shopee_video",
+          "tiktok",
+          "threads_ig"
+        ],
+        "postingMode": "local_export",
+        "threeD": {
+          "preset": "layered_stack",
+          "explodeDistance": 1.35,
+          "durationSeconds": 5,
+          "fps": 30
+        },
+        "voiceover": {
+          "enabled": true,
+          "voice": "ms-MY-OsmanNeural",
+          "burnSubtitles": true
+        }
+      },
+      "force": false,
+      "lastRunAt": "2026-12-24T18:02:35.867Z"
+    },
+    {
       "id": "demo-filter-showerhead",
       "slug": "penapis-air-mandi-vitamin-c",
       "status": "done",
+      "force": false,
+      "lastRunAt": "2026-12-24T16:43:42.988Z",
       "product": {
         "shopeeUrl": "https://shopee.com.my/product/123456/789012345",
         "title": "Kepala Paip Shower Penapis Air 3-Lapisan Vitamin C (Anti Klorin & Karat)",
@@ -46,9 +132,7 @@
           "voice": "ms-MY-YasminNeural",
           "burnSubtitles": true
         }
-      },
-      "force": false,
-      "lastRunAt": "2026-12-24T16:43:42.988Z"
+      }
     },
     {
       "id": "demo-kids-baju-kurung",

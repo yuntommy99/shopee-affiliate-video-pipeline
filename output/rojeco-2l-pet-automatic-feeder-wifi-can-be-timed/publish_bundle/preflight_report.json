@@ -1,0 +1,42 @@
+{
+  "runId": "run-732c7b5e",
+  "passed": true,
+  "gates": [
+    {
+      "gateId": "PF-01",
+      "name": "Minors / Kids AI UGC Guardrail",
+      "passed": true,
+      "severity": "WARNING",
+      "detail": "Standard adult/product mode verified."
+    },
+    {
+      "gateId": "PF-02",
+      "name": "Banned Claims & Debug Leak Audit",
+      "passed": true,
+      "severity": "BLOCKER",
+      "detail": "Zero prohibited medical cures, absolute 100% guarantees, counterfeit wording, or debug leaks."
+    },
+    {
+      "gateId": "PF-03",
+      "name": "Cross-Platform Hygiene (TikTok Cleanliness)",
+      "passed": true,
+      "severity": "BLOCKER",
+      "detail": "TikTok copy & hashtags verified clean (zero Shopee / Beg Oren mentions)."
+    },
+    {
+      "gateId": "PF-04",
+      "name": "Shopee Video AI-Disclosure Reminder",
+      "passed": true,
+      "severity": "BLOCKER",
+      "detail": "Mandatory Shopee Video AI-Generated Content disclosure checklist verified."
+    },
+    {
+      "gateId": "PF-05",
+      "name": "Storyboard & Reference Image Anchoring",
+      "passed": true,
+      "severity": "WARNING",
+      "detail": "Ready: 4 scenes anchored to 8 product reference photo(s)."
+    }
+  ],
+  "exportedBundleDir": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/publish_bundle"
+}

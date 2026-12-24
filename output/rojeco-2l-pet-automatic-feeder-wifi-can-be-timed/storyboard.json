@@ -1,0 +1,183 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-24T18:01:23.434Z",
+  "generatorMode": "offline_template",
+  "productSlug": "rojeco-2l-pet-automatic-feeder-wifi-can-be-timed",
+  "product": {
+    "title": "ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Quantitative WAutomatic Pet Feeder",
+    "price": "Lihat Beg Oren",
+    "shopeeUrl": "https://s.shopee.com.my/gSfqR0ux1",
+    "specs": [
+      "Kualiti kemas & praktikal untuk kegunaan harian"
+    ],
+    "commissionNotes": "",
+    "referenceImages": [
+      {
+        "path": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/inputs/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/photo_1.jpg",
+        "label": "photo_1.jpg",
+        "role": "front"
+      },
+      {
+        "path": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/inputs/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/photo_2.jpg",
+        "label": "photo_2.jpg",
+        "role": "closeup_material"
+      },
+      {
+        "path": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/inputs/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/photo_3.jpg",
+        "label": "photo_3.jpg",
+        "role": "other"
+      },
+      {
+        "path": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/inputs/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/photo_4.jpg",
+        "label": "photo_4.jpg",
+        "role": "other"
+      },
+      {
+        "path": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/inputs/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/photo_5.jpg",
+        "label": "photo_5.jpg",
+        "role": "other"
+      },
+      {
+        "path": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/inputs/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/photo_6.jpg",
+        "label": "photo_6.jpg",
+        "role": "other"
+      },
+      {
+        "path": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/inputs/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/photo_7.jpg",
+        "label": "photo_7.jpg",
+        "role": "other"
+      },
+      {
+        "path": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/inputs/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/photo_8.jpg",
+        "label": "photo_8.jpg",
+        "role": "other"
+      }
+    ]
+  },
+  "effectiveConfig": {
+    "nicheFormat": "everyday_hybrid_3d_ugc",
+    "visualStyle": "raw_iphone_ugc",
+    "language": "bm_santai",
+    "hookStyle": "pain_point",
+    "pacing": "standard_25_30s",
+    "generationEngine": "threejs_auto_render",
+    "aspectRatio": "9:16",
+    "platforms": [
+      "shopee_video",
+      "tiktok",
+      "threads_ig"
+    ],
+    "postingMode": "local_export",
+    "threeD": {
+      "preset": "layered_stack",
+      "explodeDistance": 1.35,
+      "durationSeconds": 5,
+      "fps": 30
+    },
+    "voiceover": {
+      "enabled": true,
+      "voice": "ms-MY-OsmanNeural",
+      "burnSubtitles": true
+    }
+  },
+  "compliance": {
+    "containsMinorsFlag": false,
+    "minorKeywordsDetected": [],
+    "minorsGuardrailApplied": false,
+    "overridesApplied": [],
+    "policyWarnings": [],
+    "shopeeAiDisclosureRequired": true,
+    "tiktokCrossPlatformCleaned": true
+  },
+  "totalDurationSec": 28,
+  "scenes": [
+    {
+      "sceneNumber": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "segmentType": "3d_cutaway",
+      "visualAction": "Three.js 3D exploded-view cutaway of ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Quantitative WAutomatic Pet Feeder, smoothly separating internal layers with floating callout labels showing how it works.",
+      "cameraMove": "Smooth 3D orbital arc (-32° to +42°) with subtle push-in as layers separate.",
+      "onScreenText": "MACAM MANA IA BERFUNGSI? (Lihat Beg Oren)",
+      "voiceoverLine": "Eh, tunggu dulu! Sebelum checkout, tengok detail ROJECO 2L Pet Automatic Feeder WiFi Can Be T ni dulu.",
+      "referenceImageHints": [
+        "photo_1.jpg (front)",
+        "photo_2.jpg (closeup_material)",
+        "photo_3.jpg (other)",
+        "photo_4.jpg (other)",
+        "photo_5.jpg (other)",
+        "photo_6.jpg (other)",
+        "photo_7.jpg (other)",
+        "photo_8.jpg (other)"
+      ],
+      "imageToVideoPrompt": "[3D CUTAWAY - RENDERED VIA THREE.JS] Vertical 9:16 3D exploded-view animation of ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Quantitative WAutomatic Pet Feeder. Matte clay and translucent X-ray cutaway showing internal layers: Kualiti kemas & praktikal untuk kegunaan harian. Smooth orbital camera, crisp floating specification lines. Strictly anchored to uploaded reference images [photo_1.jpg (front), photo_2.jpg (closeup_material), photo_3.jpg (other), photo_4.jpg (other), photo_5.jpg (other), photo_6.jpg (other), photo_7.jpg (other), photo_8.jpg (other)] — preserve exact fabric weave, lace/stitching, geometry, colors, and proportions with zero morphing or hallucinated features.",
+      "negativePrompt": "distorted logo, morphed fabric pattern, extra fingers, hallucinated buttons or accessories, blurry product details, watermark"
+    },
+    {
+      "sceneNumber": 2,
+      "startSec": 5,
+      "endSec": 13,
+      "segmentType": "ugc_demo",
+      "visualAction": "Hands-on real-world demo showcasing: Kualiti kemas & praktikal untuk kegunaan harian.",
+      "cameraMove": "Close-up handheld demonstration angle.",
+      "onScreenText": "Kualiti kemas & praktikal untuk kegunaan har",
+      "voiceoverLine": "Ini bahagian paling penting: Kualiti kemas & praktikal untuk kegunaan harian. Nampak terus beza fungsi dia dari dalam.",
+      "referenceImageHints": [
+        "photo_1.jpg (front)",
+        "photo_2.jpg (closeup_material)",
+        "photo_3.jpg (other)",
+        "photo_4.jpg (other)",
+        "photo_5.jpg (other)",
+        "photo_6.jpg (other)",
+        "photo_7.jpg (other)",
+        "photo_8.jpg (other)"
+      ],
+      "imageToVideoPrompt": "Vertical 9:16. Shot on iPhone 15 Pro handheld, subtle natural micro-shake, authentic Malaysian terrace house daylight streaming through window, candid everyday UGC aesthetic, zero studio gloss. Authentic real-world demonstration of ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Quantitative WAutomatic Pet Feeder in use (Kualiti kemas & praktikal untuk kegunaan harian), natural Malaysian household background, realistic physics and lighting. Strictly anchored to uploaded reference images [photo_1.jpg (front), photo_2.jpg (closeup_material), photo_3.jpg (other), photo_4.jpg (other), photo_5.jpg (other), photo_6.jpg (other), photo_7.jpg (other), photo_8.jpg (other)] — preserve exact fabric weave, lace/stitching, geometry, colors, and proportions with zero morphing or hallucinated features.",
+      "negativePrompt": "distorted logo, morphed fabric pattern, extra fingers, hallucinated buttons or accessories, blurry product details, watermark"
+    },
+    {
+      "sceneNumber": 3,
+      "startSec": 13,
+      "endSec": 21,
+      "segmentType": "ugc_demo",
+      "visualAction": "Hands-on real-world demo showcasing: Kualiti kemas & praktikal untuk kegunaan harian.",
+      "cameraMove": "Over-the-shoulder POV real-use shot.",
+      "onScreenText": "Kualiti kemas & praktikal untuk kegunaan har",
+      "voiceoverLine": "Tambahan pula, senang digunakan setiap hari tanpa leceh. berbaloi dengan harga yang ditawarkan — memang praktikal untuk kegunaan harian kat rumah.",
+      "referenceImageHints": [
+        "photo_1.jpg (front)",
+        "photo_2.jpg (closeup_material)",
+        "photo_3.jpg (other)",
+        "photo_4.jpg (other)",
+        "photo_5.jpg (other)",
+        "photo_6.jpg (other)",
+        "photo_7.jpg (other)",
+        "photo_8.jpg (other)"
+      ],
+      "imageToVideoPrompt": "Vertical 9:16. Shot on iPhone 15 Pro handheld, subtle natural micro-shake, authentic Malaysian terrace house daylight streaming through window, candid everyday UGC aesthetic, zero studio gloss. Authentic real-world demonstration of ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Quantitative WAutomatic Pet Feeder in use (Kualiti kemas & praktikal untuk kegunaan harian), natural Malaysian household background, realistic physics and lighting. Strictly anchored to uploaded reference images [photo_1.jpg (front), photo_2.jpg (closeup_material), photo_3.jpg (other), photo_4.jpg (other), photo_5.jpg (other), photo_6.jpg (other), photo_7.jpg (other), photo_8.jpg (other)] — preserve exact fabric weave, lace/stitching, geometry, colors, and proportions with zero morphing or hallucinated features.",
+      "negativePrompt": "distorted logo, morphed fabric pattern, extra fingers, hallucinated buttons or accessories, blurry product details, watermark"
+    },
+    {
+      "sceneNumber": 4,
+      "startSec": 21,
+      "endSec": 28,
+      "segmentType": "cta",
+      "visualAction": "Satisfying after-result shot with ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Quantitative WAutomatic Pet Feeder placed neatly in frame, thumbs-up / clean reveal leaving lower-third clear for CTA.",
+      "cameraMove": "Steady handheld hero reveal with slight pull-back.",
+      "onScreenText": "CEK HARGA PROMO SEKARANG 👇",
+      "voiceoverLine": "Kalau nak cuba sendiri sebelum harga naik, tekan beg oren kat bawah sekarang ya!",
+      "referenceImageHints": [
+        "photo_1.jpg (front)",
+        "photo_2.jpg (closeup_material)",
+        "photo_3.jpg (other)",
+        "photo_4.jpg (other)",
+        "photo_5.jpg (other)",
+        "photo_6.jpg (other)",
+        "photo_7.jpg (other)",
+        "photo_8.jpg (other)"
+      ],
+      "imageToVideoPrompt": "Vertical 9:16. Shot on iPhone 15 Pro handheld, subtle natural micro-shake, authentic Malaysian terrace house daylight streaming through window, candid everyday UGC aesthetic, zero studio gloss. Clean real-world after-result tabletop shot of ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Quantitative WAutomatic Pet Feeder in everyday Malaysian home environment, crisp product visibility, warm natural lighting. Strictly anchored to uploaded reference images [photo_1.jpg (front), photo_2.jpg (closeup_material), photo_3.jpg (other), photo_4.jpg (other), photo_5.jpg (other), photo_6.jpg (other), photo_7.jpg (other), photo_8.jpg (other)] — preserve exact fabric weave, lace/stitching, geometry, colors, and proportions with zero morphing or hallucinated features.",
+      "negativePrompt": "distorted logo, morphed fabric pattern, extra fingers, hallucinated buttons or accessories, blurry product details, watermark"
+    }
+  ]
+}

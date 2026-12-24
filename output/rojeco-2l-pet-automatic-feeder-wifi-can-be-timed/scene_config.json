@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0",
+  "productTitle": "ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Quantitative WAutomatic Pet Feeder",
+  "preset": "layered_stack",
+  "aspectRatio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationSeconds": 5,
+  "explodeDistance": 1.35,
+  "backgroundColor": "#f6f3ee",
+  "accentColor": "#ee4d2d",
+  "shaderStyle": "clean_studio",
+  "cameraPath": {
+    "startAngleDeg": -32,
+    "endAngleDeg": 42,
+    "elevationDeg": 22,
+    "zoomStart": 5.4,
+    "zoomEnd": 4.3
+  },
+  "layers": [
+    {
+      "id": "layer_1",
+      "name": "Kualiti kemas & praktikal untuk ke",
+      "subtitle": "Kualiti kemas & praktikal untuk kegunaan harian",
+      "color": "#e85d3f",
+      "material": "translucent_xray",
+      "thickness": 0.36,
+      "textureImage": "photo_1.jpg"
+    },
+    {
+      "id": "layer_2",
+      "name": "Layer 2",
+      "subtitle": "Layer 2",
+      "color": "#f4a261",
+      "material": "matte_clay",
+      "thickness": 0.28,
+      "textureImage": "photo_2.jpg"
+    },
+    {
+      "id": "layer_3",
+      "name": "Layer 3",
+      "subtitle": "Layer 3",
+      "color": "#2a9d8f",
+      "material": "brushed_metal",
+      "thickness": 0.28,
+      "textureImage": "photo_3.jpg"
+    }
+  ],
+  "calloutBadge": "Lihat Beg Oren • 3-Layer Breakdown"
+}

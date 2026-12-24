@@ -1,0 +1,51 @@
+{
+  "runId": "run-732c7b5e",
+  "slug": "rojeco-2l-pet-automatic-feeder-wifi-can-be-timed",
+  "outputDir": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed",
+  "generatorMode": "offline_template",
+  "files": {
+    "storyboardJson": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/storyboard.json",
+    "videoPromptsMd": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/video_prompts.md",
+    "sceneConfigJson": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/scene_config.json",
+    "captionsAndCopyMd": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/captions_and_copy.md",
+    "variationsAbTestMd": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/variations_ab_test.md",
+    "publishBundleDir": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/publish_bundle",
+    "rendered3dVideo": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/media/3d_cutaway.mp4",
+    "veoVideos": [],
+    "subtitlesSrt": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/media/subtitles.srt",
+    "subtitlesAss": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/media/subtitles.ass",
+    "stitchScriptSh": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/media/stitch.sh",
+    "finalStitchedVideo": "/home/runner/work/shopee-affiliate-video-pipeline/shopee-affiliate-video-pipeline/output/rojeco-2l-pet-automatic-feeder-wifi-can-be-timed/media/final_9x16.mp4"
+  },
+  "preflightPassed": true,
+  "winningVariation": "C",
+  "estimatedCostUsd": 0,
+  "compliance": {
+    "containsMinorsFlag": false,
+    "minorKeywordsDetected": [],
+    "minorsGuardrailApplied": false,
+    "overridesApplied": [],
+    "policyWarnings": [],
+    "shopeeAiDisclosureRequired": true,
+    "tiktokCrossPlatformCleaned": true
+  },
+  "logs": [
+    "[Supervisor] Initialized run-732c7b5e",
+    "[Intake] Product \"ROJECO 2L Pet Automatic Feeder WiFi Can Be Timed Quantitative WAutomatic Pet Feeder\" -> slug \"rojeco-2l-pet-automatic-feeder-wifi-can-be-timed\" (8 reference photo(s)).",
+    "[Researcher] MYR PriceTier=mid (n/a), Awareness=problem_aware, Archetype=everyday_affiliate_find",
+    "[Strategist] Recommended 28s (problem_demo), MYT Slot=\"8:30 PM – 9:30 PM MYT (High-Intent Evening Review Window)\", Hooks=[negative_hook, curiosity_gap, pattern_interrupt]",
+    "[Supervisor QA] Selected Winning Variation C (passed=true)",
+    "Calling Gemini (gemini-2.5-flash) with 4 attached reference photo(s)...",
+    "Gemini call failed ({\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\"status\":\"NOT_FOUND\"}}) — falling back to Offline Template Mode.",
+    "Generated Three.js scene_config.json.",
+    "[Publisher Gate] ALL PF-01..PF-05 gates PASSED -> exported publish_bundle/",
+    "Launching headless Chromium for Three.js 1080x1920 cutaway (5s @ 30fps)...",
+    "Rendered Three.js MP4 clip: 3d_cutaway.mp4",
+    "Generated timed subtitles: subtitles.srt & styled subtitles.ass",
+    "Voiceover TTS skipped (Connect Error: [object Object]). On GitHub Actions or any internet-connected machine, msedge-tts will generate voiceover.mp3 automatically.",
+    "Generated reusable FFmpeg stitch script (-14 LUFS + ASS/SRT): stitch.sh",
+    "Running FFmpeg stitch (1 clip(s), audio=false, burnSubtitles=true)...",
+    "Stitched final video: final_9x16.mp4",
+    "[Cost Ledger] Recorded run cost: $0.0000 (offline_template)."
+  ]
+}
